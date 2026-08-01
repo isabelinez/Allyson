@@ -1,0 +1,1969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ALLYSON DUARTE — Training Program</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  --black: #0A0A0A;
+  --dark: #111111;
+  --card: #161616;
+  --card2: #1a1a1a;
+  --orange: #FF6B00;
+  --orange-dim: rgba(255,107,0,0.12);
+  --orange-border: rgba(255,107,0,0.3);
+  --white: #FFFFFF;
+  --grey: #888888;
+  --grey2: #444444;
+  --grey3: #2a2a2a;
+  --light: #EFEFEF;
+  --green: #22c55e;
+  --blue: #4da3ff;
+  --yellow: #facc15;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--dark); }
+::-webkit-scrollbar-thumb { background: var(--grey2); border-radius: 2px; }
+
+/* ── HEADER ── */
+.header { background: var(--dark); border-bottom: 2px solid var(--orange); padding: 0 1.5rem; position: sticky; top: 0; z-index: 200; }
+.header-inner { max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.35rem; letter-spacing: 3px; color: var(--orange); line-height: 1; }
+.logo span { color: var(--white); }
+.logo-sub { display: block; font-family: 'Inter', sans-serif; font-size: 0.52rem; letter-spacing: 3px; color: var(--grey); font-weight: 700; text-transform: uppercase; margin-top: 2px; }
+.header-right { display: flex; align-items: center; gap: 0.75rem; }
+.sync-badge { display:flex; align-items:center; gap:6px; font-size:0.6rem; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--grey); background:#1a1a1a; border:1px solid #2a2a2a; padding:4px 10px; border-radius:20px; white-space:nowrap; }
+.sync-dot { width:6px; height:6px; border-radius:50%; background:var(--grey2); flex-shrink:0; }
+.sync-dot.syncing { background: var(--orange); animation: syncpulse 1s infinite; }
+.sync-dot.synced { background: var(--green); }
+.sync-dot.offline { background: #ef4444; }
+@keyframes syncpulse { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
+.badge { background: var(--orange); color: var(--black); font-size: 0.6rem; font-weight: 800; letter-spacing: 2px; padding: 4px 10px; border-radius: 2px; text-transform: uppercase; }
+.phase-badge { background: transparent; color: var(--orange); border: 1px solid var(--orange-border); font-size: 0.6rem; font-weight: 700; letter-spacing: 2px; padding: 4px 10px; border-radius: 2px; text-transform: uppercase; }
+
+/* ── HERO ── */
+.hero { background: linear-gradient(135deg, #0A0A0A 0%, #140800 45%, #0A0A0A 100%); padding: 2.5rem 1.5rem 2rem; border-bottom: 1px solid #1c1c1c; position: relative; overflow: hidden; }
+.hero::after { content: 'STRENGTH'; position: absolute; right: -40px; top: -15px; font-family: 'Bebas Neue', sans-serif; font-size: 10rem; color: rgba(255,107,0,0.035); letter-spacing: 8px; pointer-events: none; white-space: nowrap; }
+.hero-inner { max-width: 1280px; margin: 0 auto; }
+.hero-label { font-size: 0.65rem; font-weight: 700; letter-spacing: 5px; color: var(--orange); text-transform: uppercase; margin-bottom: 0.5rem; }
+.hero-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.2rem, 6vw, 4rem); letter-spacing: 4px; line-height: 0.95; margin-bottom: 0.6rem; }
+.hero-name .accent { color: var(--orange); }
+.hero-desc { font-size: 0.8rem; color: var(--grey); font-weight: 400; letter-spacing: 0.5px; margin-bottom: 1.5rem; max-width: 560px; line-height: 1.6; }
+.hero-stats { display: flex; gap: 2rem; flex-wrap: wrap; }
+.stat { display: flex; flex-direction: column; gap: 3px; }
+.stat-val { font-family: 'Bebas Neue', sans-serif; font-size: 1.7rem; color: var(--orange); letter-spacing: 2px; line-height: 1; }
+.stat-val sup { font-size: 0.9rem; }
+.stat-label { font-size: 0.6rem; color: var(--grey); letter-spacing: 2.5px; text-transform: uppercase; font-weight: 600; }
+.stat-divider { width: 1px; background: var(--grey2); align-self: stretch; }
+
+/* ── GOALS STRIP ── */
+.goals-strip { background: linear-gradient(90deg, #140800 0%, #0f0f0f 100%); border-bottom: 1px solid var(--grey3); padding: 0.75rem 1.5rem; }
+.goals-strip-inner { max-width: 1280px; margin: 0 auto; display: flex; gap: 2rem; flex-wrap: wrap; align-items: center; }
+.goal-pill { display: flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; color: var(--light); font-weight: 500; }
+.goal-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--orange); flex-shrink: 0; }
+
+/* ── CONNECTION TEST ── */
+#connTestStrip { background:#111; border-bottom:1px solid #222; padding:0.5rem 1.5rem; display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; }
+
+/* ── TABS ── */
+.tabs-wrapper { background: var(--dark); border-bottom: 1px solid #1c1c1c; overflow-x: auto; scrollbar-width: none; position: sticky; top: 60px; z-index: 100; }
+.tabs-wrapper::-webkit-scrollbar { display: none; }
+.tabs { max-width: 1280px; margin: 0 auto; display: flex; padding: 0 1.5rem; }
+.tab { padding: 0.9rem 1rem; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--grey); cursor: pointer; border: none; background: none; border-bottom: 3px solid transparent; white-space: nowrap; transition: all 0.2s; font-family: 'Inter', sans-serif; line-height: 1.5; }
+.tab:hover { color: var(--white); }
+.tab.active { color: var(--orange); border-bottom-color: var(--orange); }
+.tab-sub { display: block; font-size: 0.52rem; color: inherit; letter-spacing: 1px; margin-top: 1px; }
+
+/* ── CONTENT ── */
+.content { max-width: 1280px; margin: 0 auto; padding: 2rem 1.5rem; }
+.section { display: none; }
+.section.active { display: block; }
+.section-header { margin-bottom: 1.75rem; }
+.section-eyebrow { font-size: 0.62rem; font-weight: 700; letter-spacing: 4px; color: var(--orange); text-transform: uppercase; margin-bottom: 0.4rem; }
+.section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: 4px; line-height: 1; }
+
+/* ── ACCORDION ── */
+.phase-block { background: var(--card); border-radius: 6px; overflow: hidden; margin-bottom: 1rem; border: 1px solid #1e1e1e; transition: border-color 0.2s; }
+.phase-block:hover { border-color: #2a2a2a; }
+.phase-header { background: var(--orange); padding: 0.8rem 1.25rem; display: flex; align-items: center; justify-content: space-between; cursor: pointer; user-select: none; transition: background 0.15s; }
+.phase-header:hover { background: #e86000; }
+.phase-header.warmup-hdr { background: #1a3a1a; border-left: 3px solid var(--green); }
+.phase-header.warmup-hdr:hover { background: #1e421e; }
+.phase-header.cooldown-hdr { background: #0d1a2e; border-left: 3px solid #60a5fa; }
+.phase-header.cooldown-hdr:hover { background: #0f2035; }
+.phase-header-left { display: flex; align-items: center; gap: 0.75rem; }
+.phase-label { font-family: 'Bebas Neue', sans-serif; font-size: 1.2rem; color: var(--black); line-height: 1; min-width: 20px; }
+.phase-label.green { color: var(--green); }
+.phase-label.blue { color: #60a5fa; }
+.phase-title { font-weight: 800; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; color: var(--black); }
+.phase-title.green { color: #86efac; }
+.phase-title.blue { color: #93c5fd; }
+.phase-sub { font-size: 0.65rem; color: rgba(0,0,0,0.5); font-weight: 500; }
+.phase-sub.green { color: rgba(134,239,172,0.6); }
+.phase-sub.blue { color: rgba(147,197,253,0.6); }
+.phase-toggle { font-size: 1.1rem; color: var(--black); font-weight: 700; transition: transform 0.3s ease; line-height: 1; width: 22px; text-align: center; }
+.phase-toggle.green { color: var(--green); }
+.phase-toggle.blue { color: #60a5fa; }
+.phase-toggle.open { transform: rotate(45deg); }
+.phase-body { display: block; }
+.phase-body.collapsed { display: none; }
+
+/* ── WARMUP / COOLDOWN PILLS ── */
+.pill-section { padding: 1rem 1.25rem 0.85rem; }
+.pill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.5rem; }
+.pill-item { background: #1c1c1c; border-radius: 5px; padding: 0.65rem 0.9rem; display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; border: 1px solid #252525; }
+.pill-item.warm { border-left: 2px solid var(--green); }
+.pill-item.cool { border-left: 2px solid #60a5fa; }
+.pill-text { font-size: 0.75rem; color: var(--light); font-weight: 500; line-height: 1.4; flex: 1; }
+.pill-sets { font-size: 0.65rem; color: var(--grey); margin-top: 2px; }
+
+/* ── EXERCISES ── */
+.ex-section { padding: 0.5rem 1.25rem 0.75rem; }
+.exercise { padding: 0.75rem 0; border-bottom: 1px solid #1a1a1a; }
+.exercise:last-child { border-bottom: none; }
+.ex-top { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.6rem; }
+.ex-num { font-family: 'Bebas Neue', sans-serif; font-size: 1.1rem; color: var(--orange); min-width: 26px; line-height: 1; }
+.ex-info { flex: 1; min-width: 0; }
+.ex-name { font-size: 0.85rem; font-weight: 700; color: var(--white); line-height: 1.3; }
+.ex-sets-line { display: flex; align-items: center; gap: 0.5rem; margin-top: 3px; flex-wrap: wrap; }
+.ex-sets { font-size: 0.68rem; color: var(--grey); }
+.ex-note { font-size: 0.65rem; color: var(--orange); font-style: italic; margin-top: 2px; }
+.rest-pill { font-size: 0.6rem; font-weight: 700; letter-spacing: 1px; background: rgba(255,107,0,0.1); border: 1px solid rgba(255,107,0,0.2); color: var(--orange); padding: 2px 7px; border-radius: 3px; text-transform: uppercase; }
+.ex-actions { display: flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
+.video-btn { display: inline-flex; align-items: center; gap: 4px; background: var(--orange-dim); border: 1px solid var(--orange-border); color: var(--orange); font-size: 0.6rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 5px 9px; border-radius: 4px; text-decoration: none; white-space: nowrap; transition: all 0.18s; flex-shrink: 0; }
+.video-btn:hover { background: var(--orange); color: var(--black); }
+.video-btn svg { width: 9px; height: 9px; flex-shrink: 0; }
+
+/* ── WEIGHT LOG ── */
+.weight-log { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem; background: #111; border-radius: 5px; border: 1px solid #222; }
+.weight-log-label { font-size: 0.6rem; font-weight: 700; letter-spacing: 2px; color: var(--grey); text-transform: uppercase; white-space: nowrap; }
+.set-inputs { display: flex; gap: 0.4rem; flex-wrap: wrap; align-items: center; flex: 1; }
+.set-entry { display: flex; align-items: center; gap: 3px; }
+.set-label { font-size: 0.6rem; color: var(--grey2); font-weight: 600; min-width: 18px; }
+.weight-input { background: #1a1a1a; border: 1px solid #333; border-radius: 4px; color: var(--white); font-size: 0.75rem; font-weight: 600; font-family: 'Inter', sans-serif; padding: 4px 6px; width: 58px; text-align: center; transition: border-color 0.15s; -moz-appearance: textfield; }
+.weight-input::-webkit-outer-spin-button, .weight-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.weight-input:focus { outline: none; border-color: var(--orange); background: #1e1000; }
+.weight-input::placeholder { color: var(--grey2); font-size: 0.65rem; }
+.unit-tag { font-size: 0.58rem; color: var(--grey); font-weight: 600; }
+.log-note-field { width: 100%; background: #111; border: 1px solid #222; border-radius: 4px; color: var(--grey); font-size: 0.72rem; font-family: 'Inter', sans-serif; padding: 5px 8px; resize: none; margin-top: 0.35rem; min-height: 36px; transition: border-color 0.15s; }
+.log-note-field:focus { outline: none; border-color: var(--grey2); color: var(--light); }
+.log-note-field::placeholder { color: var(--grey2); }
+
+/* ── INFO / NUTRITION ── */
+.info-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+.info-card { background: var(--card); border: 1px solid #1e1e1e; border-radius: 6px; padding: 1.25rem; transition: border-color 0.2s; }
+.info-card:hover { border-color: #2a2a2a; }
+.info-card-label { font-size: 0.6rem; font-weight: 800; letter-spacing: 3px; color: var(--orange); text-transform: uppercase; margin-bottom: 0.85rem; line-height: 1.4; }
+.info-card-list { list-style: none; }
+.info-card-list li { font-size: 0.78rem; color: var(--light); padding: 0.35rem 0; border-bottom: 1px solid #1c1c1c; display: flex; align-items: flex-start; gap: 0.5rem; line-height: 1.5; }
+.info-card-list li:last-child { border-bottom: none; }
+.info-card-list li::before { content: '▸'; color: var(--orange); font-size: 0.65rem; margin-top: 2px; flex-shrink: 0; }
+
+/* ── RECOVERY CARDS ── */
+.rec-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.rec-card { background: var(--card); border: 1px solid #1e1e1e; border-radius: 6px; padding: 1.25rem; }
+.rec-icon { font-size: 1.6rem; margin-bottom: 0.5rem; }
+.rec-title { font-weight: 800; font-size: 0.82rem; margin-bottom: 0.4rem; color: var(--white); letter-spacing: 0.3px; }
+.rec-body { font-size: 0.74rem; color: var(--grey); line-height: 1.65; }
+
+/* ── ALERT BANNERS ── */
+.alert-banner { background: linear-gradient(135deg, #140800 0%, #0f0f0f 100%); border: 1px solid #2a2a2a; border-left: 4px solid var(--orange); border-radius: 6px; padding: 1.1rem 1.25rem; margin-bottom: 1.25rem; }
+.alert-banner-label { font-size: 0.6rem; font-weight: 800; letter-spacing: 3px; color: var(--orange); text-transform: uppercase; margin-bottom: 0.6rem; }
+.alert-banner-list { list-style: none; }
+.alert-banner-list li { font-size: 0.78rem; color: var(--light); line-height: 1.6; padding: 0.2rem 0; display: flex; gap: 0.5rem; }
+.alert-banner-list li::before { content: '→'; color: var(--orange); flex-shrink: 0; }
+
+/* ── RULES ── */
+.rule-card { background: var(--card); border: 1px solid #1e1e1e; border-radius: 6px; padding: 1.25rem; margin-bottom: 0.75rem; display: flex; gap: 1rem; align-items: flex-start; }
+.rule-num { font-family: 'Bebas Neue', sans-serif; font-size: 2.5rem; color: var(--orange); line-height: 1; min-width: 44px; opacity: 0.5; }
+.rule-title { font-weight: 800; font-size: 0.85rem; color: var(--white); margin-bottom: 0.35rem; letter-spacing: 0.3px; }
+.rule-body { font-size: 0.75rem; color: var(--grey); line-height: 1.65; }
+
+.timeline-block { background: var(--card); border: 1px solid #1e1e1e; border-radius: 6px; overflow: hidden; margin-bottom: 1.25rem; }
+.timeline-header { background: var(--orange); padding: 0.65rem 1.25rem; display: flex; align-items: center; gap: 0.75rem; }
+.timeline-header-title { font-weight: 800; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; color: var(--black); }
+.timeline-header-period { font-size: 0.65rem; color: rgba(0,0,0,0.5); font-weight: 600; }
+.timeline-body { padding: 1rem 1.25rem; }
+.timeline-list { list-style: none; }
+.timeline-list li { font-size: 0.78rem; color: var(--light); line-height: 1.6; padding: 0.25rem 0; display: flex; gap: 0.5rem; }
+.timeline-list li::before { content: '✓'; color: var(--orange); flex-shrink: 0; font-weight: 800; }
+
+/* ── NOTES ── */
+.notes-area { background: var(--card); border: 1px solid #1e1e1e; border-radius: 6px; overflow: hidden; margin-bottom: 1rem; }
+.notes-area-header { background: #1c1c1c; padding: 0.65rem 1.25rem; display: flex; align-items: center; justify-content: space-between; }
+.notes-area-title { font-size: 0.68rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--white); }
+.notes-area-sub { font-size: 0.6rem; color: var(--grey); }
+.notes-body { padding: 0.75rem 1.25rem; }
+.note-entry { background: #111; border: 1px solid #222; border-left: 3px solid var(--orange); border-radius: 4px; padding: 0.65rem 0.85rem; margin-bottom: 0.5rem; font-size: 0.74rem; color: var(--light); line-height: 1.6; }
+.note-date { font-size: 0.6rem; color: var(--orange); font-weight: 700; letter-spacing: 1px; margin-bottom: 3px; }
+.session-note-input { width: 100%; background: #111; border: 1px solid #222; border-radius: 5px; color: var(--light); font-size: 0.78rem; font-family: 'Inter', sans-serif; padding: 0.65rem 0.85rem; resize: vertical; min-height: 80px; transition: border-color 0.15s; line-height: 1.6; }
+.session-note-input:focus { outline: none; border-color: var(--orange); }
+.session-note-input::placeholder { color: var(--grey2); }
+.save-note-btn { margin-top: 0.5rem; background: var(--orange); color: var(--black); font-size: 0.65rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; padding: 8px 18px; border-radius: 4px; border: none; cursor: pointer; transition: background 0.15s; font-family: 'Inter', sans-serif; }
+.save-note-btn:hover { background: #e86000; }
+
+.log-save-row { display: flex; align-items: center; justify-content: flex-end; gap: 0.6rem; margin-top: 0.4rem; }
+.save-log-btn { background: var(--orange); color: var(--black); font-size: 0.6rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; padding: 6px 14px; border-radius: 4px; border: none; cursor: pointer; transition: background 0.15s; font-family: 'Inter', sans-serif; flex-shrink: 0; }
+.save-log-btn:hover { background: #e86000; }
+.save-log-btn.saved { background: var(--green); color: var(--black); }
+.saved-tag { font-size: 0.62rem; color: var(--grey); font-weight: 600; opacity: 0; transition: opacity 0.2s; }
+.saved-tag.show { opacity: 1; color: var(--green); }
+
+/* ── HISTORY ── */
+.weight-log-label-btn { background: none; border: none; font-size: 0.6rem; font-weight: 700; letter-spacing: 2px; color: var(--grey); text-transform: uppercase; white-space: nowrap; cursor: pointer; display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; padding: 2px 0; transition: color 0.15s; }
+.weight-log-label-btn:hover { color: var(--orange); }
+.weight-log-label-btn .hist-caret { font-size: 0.55rem; transition: transform 0.2s; display: inline-block; }
+.weight-log-label-btn.open .hist-caret { transform: rotate(90deg); }
+.weight-log-label-btn .hist-count { background: var(--orange); color: var(--black); font-size: 0.52rem; font-weight: 800; padding: 1px 5px; border-radius: 8px; min-width: 14px; text-align: center; display: none; }
+.weight-log-label-btn.has-history .hist-count { display: inline-block; }
+.history-panel { display: none; margin-top: 0.4rem; background: #0d0d0d; border: 1px solid #222; border-radius: 5px; padding: 0.6rem 0.75rem; max-height: 220px; overflow-y: auto; }
+.history-panel.open { display: block; }
+.history-empty { font-size: 0.7rem; color: var(--grey2); font-style: italic; text-align: center; padding: 0.5rem 0; }
+.history-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.4rem 0; border-bottom: 1px solid #1c1c1c; }
+.history-row:last-child { border-bottom: none; }
+.history-date { font-size: 0.62rem; color: var(--orange); font-weight: 700; letter-spacing: 0.5px; white-space: nowrap; }
+.history-sets { font-size: 0.68rem; color: var(--light); font-weight: 500; text-align: right; }
+.history-note { font-size: 0.65rem; color: var(--grey); font-style: italic; margin-top: 2px; text-align: right; }
+.history-row-content { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; flex: 1; }
+
+.divider { border: none; border-top: 1px solid #1c1c1c; margin: 1.5rem 0; }
+
+/* ── COMPLETE DAY / PROGRESS ── */
+.complete-day-btn { width:100%; padding:0.85rem; border-radius:6px; border:none; background:var(--orange); color:var(--black); font-weight:800; font-size:0.75rem; letter-spacing:2px; text-transform:uppercase; margin-top:0.5rem; cursor:pointer; font-family:'Inter',sans-serif; transition:background 0.15s; }
+.complete-day-btn:hover { background:#e86000; }
+.complete-day-btn.done { background:var(--card); color:var(--green); border:1px solid var(--green); }
+.streak-card { background: var(--card); border: 1px solid #1e1e1e; border-radius: 6px; padding: 1.5rem; text-align: center; margin-bottom: 1.5rem; }
+.streak-num { font-family: 'Bebas Neue', sans-serif; font-size: 3rem; color: var(--orange); line-height: 1; }
+.streak-lbl { font-size: 0.65rem; color: var(--grey); text-transform: uppercase; letter-spacing: 2px; margin-top: 4px; }
+.week-grid { display: flex; gap: 0.5rem; margin-top: 1.25rem; }
+.week-day { flex: 1; text-align: center; }
+.week-day .dot { width: 34px; height: 34px; border-radius: 50%; background: #111; border: 1px solid #2a2a2a; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px; font-size: 0.7rem; color: var(--grey2); font-weight: 700; }
+.week-day .dot.done { background: var(--orange); border-color: var(--orange); color: var(--black); }
+.week-day .wlbl { font-size: 0.55rem; color: var(--grey2); text-transform: uppercase; letter-spacing: 1px; }
+.history-item { background: var(--card); border: 1px solid #1e1e1e; border-radius: 6px; padding: 0.85rem 1.1rem; margin-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: center; }
+.history-item .hd-name { font-weight: 700; font-size: 0.8rem; color: var(--white); }
+.history-item .hd-date { color: var(--grey); font-size: 0.68rem; }
+
+/* ── MONTHLY CHECK-IN ── */
+.checkin-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 0.6rem; margin-bottom: 0.85rem; }
+.checkin-grid-3 { grid-template-columns: repeat(3,1fr); }
+.checkin-grid label { font-size: 0.58rem; color: var(--grey); letter-spacing: 1px; text-transform: uppercase; display: block; margin-bottom: 4px; }
+.checkin-grid input, .checkin-grid select { width: 100%; background: #1a1a1a; border: 1px solid #333; border-radius: 4px; color: var(--white); font-size: 0.78rem; font-family: 'Inter', sans-serif; padding: 7px 8px; }
+.checkin-grid input:focus, .checkin-grid select:focus { outline: none; border-color: var(--orange); }
+.checkin-subhead { font-size: 0.6rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--orange); margin: 0.9rem 0 0.6rem; }
+
+.checkin-card { background: var(--card); border: 1px solid #1e1e1e; border-radius: 6px; padding: 1rem 1.1rem; margin-bottom: 0.75rem; }
+.checkin-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; }
+.checkin-card-date { font-family: 'Bebas Neue', sans-serif; font-size: 1.1rem; letter-spacing: 1px; color: var(--white); }
+.checkin-stats-row { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.6rem; }
+.checkin-stat { background: #111; border: 1px solid #222; border-radius: 5px; padding: 0.5rem 0.75rem; min-width: 76px; text-align: center; }
+.checkin-stat-val { font-family: 'Bebas Neue', sans-serif; font-size: 1.15rem; color: var(--orange); line-height: 1; }
+.checkin-stat-label { font-size: 0.52rem; color: var(--grey); text-transform: uppercase; letter-spacing: 1px; margin-top: 2px; }
+.checkin-delta { font-size: 0.58rem; font-weight: 700; margin-top: 2px; }
+.checkin-delta.down { color: var(--green); }
+.checkin-delta.up { color: #ef4444; }
+.checkin-measurements { font-size: 0.68rem; color: var(--grey); margin-bottom: 0.5rem; line-height: 1.6; }
+.checkin-habits { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+.checkin-habit-badge { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; padding: 3px 8px; border-radius: 12px; background: rgba(255,107,0,0.1); border: 1px solid rgba(255,107,0,0.25); color: var(--orange); }
+.checkin-note { font-size: 0.7rem; color: var(--light); font-style: italic; line-height: 1.5; border-top: 1px solid #1c1c1c; padding-top: 0.5rem; margin-top: 0.3rem; }
+
+/* ── FOOD LOG (macro + brand aware) ── */
+.food-log-card { background: var(--card); border: 1px solid #1e1e1e; border-radius: 6px; overflow: hidden; margin-bottom: 1.5rem; }
+.food-log-header { background: #1c1c1c; padding: 0.85rem 1.25rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+.food-log-title { font-size: 0.7rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--white); }
+.food-log-sub { font-size: 0.62rem; color: var(--grey); margin-top: 2px; }
+.food-log-date { background: #111; border: 1px solid #2a2a2a; border-radius: 4px; color: var(--white); font-size: 0.72rem; font-family: 'Inter', sans-serif; padding: 5px 8px; }
+.food-log-body { padding: 1.1rem 1.25rem; }
+
+.macro-totals-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 0.5rem; margin-bottom: 1rem; }
+.macro-total-card { background: #111; border: 1px solid #222; border-radius: 5px; padding: 0.7rem 0.5rem; text-align: center; }
+.macro-total-val { font-family: 'Bebas Neue', sans-serif; font-size: 1.4rem; letter-spacing: 1px; line-height: 1; color: var(--orange); }
+.macro-total-val.cal { color: var(--white); }
+.macro-total-val.protein { color: var(--blue); }
+.macro-total-val.carbs { color: var(--yellow); }
+.macro-total-val.fat { color: var(--orange); }
+.macro-total-label { font-size: 0.55rem; color: var(--grey); letter-spacing: 1.5px; text-transform: uppercase; margin-top: 3px; }
+.macro-total-goal { font-size: 0.55rem; color: var(--grey2); margin-top: 1px; }
+.macro-bar-track { height: 4px; background: #222; border-radius: 2px; margin-top: 5px; overflow: hidden; }
+.macro-bar-fill { height: 100%; border-radius: 2px; transition: width 0.3s ease; }
+.macro-bar-fill.cal { background: var(--white); }
+.macro-bar-fill.protein { background: var(--blue); }
+.macro-bar-fill.carbs { background: var(--yellow); }
+.macro-bar-fill.fat { background: var(--orange); }
+
+.targets-toggle { text-align: right; font-size: 0.62rem; color: var(--grey); cursor: pointer; text-decoration: underline; margin-bottom: 0.75rem; }
+.targets-form { display: none; grid-template-columns: repeat(4,1fr); gap: 0.5rem; margin-bottom: 1rem; background: #111; border: 1px solid #222; border-radius: 5px; padding: 0.75rem; }
+.targets-form.show { display: grid; }
+.targets-form label { font-size: 0.55rem; color: var(--grey); letter-spacing: 1px; text-transform: uppercase; display: block; margin-bottom: 4px; }
+.targets-form input { width: 100%; background: #1a1a1a; border: 1px solid #333; border-radius: 4px; color: var(--white); font-size: 0.75rem; padding: 6px; text-align: center; }
+
+.search-wrap { position: relative; margin-bottom: 0.75rem; }
+.search-input { width: 100%; padding: 10px 12px; border-radius: 6px; background: #111; border: 1px solid #2a2a2a; color: var(--white); font-size: 0.8rem; font-family: 'Inter', sans-serif; }
+.search-input:focus { outline: none; border-color: var(--orange); }
+.search-input::placeholder { color: var(--grey2); }
+.search-results { position: absolute; top: calc(100% + 4px); left: 0; right: 0; background: #161616; border: 1px solid #2a2a2a; border-radius: 6px; max-height: 280px; overflow-y: auto; z-index: 20; display: none; }
+.search-results.show { display: block; }
+.search-result-item { padding: 9px 12px; border-bottom: 1px solid #222; cursor: pointer; }
+.search-result-item:last-child { border-bottom: none; }
+.search-result-item:hover { background: #1e1e1e; }
+.sr-brand { font-size: 0.58rem; text-transform: uppercase; letter-spacing: 1px; color: var(--orange); font-weight: 700; }
+.sr-name { font-size: 0.78rem; font-weight: 600; color: var(--white); margin-top: 1px; }
+.sr-macro { font-size: 0.62rem; color: var(--grey); margin-top: 2px; }
+
+.custom-toggle { text-align: center; font-size: 0.65rem; color: var(--grey); padding: 8px; cursor: pointer; text-decoration: underline; margin-bottom: 0.75rem; }
+.custom-form { display: none; background: #111; border: 1px solid #222; border-radius: 6px; padding: 0.85rem; margin-bottom: 0.75rem; }
+.custom-form.show { display: block; }
+.custom-form input { width: 100%; padding: 8px 10px; margin-bottom: 6px; border-radius: 4px; background: #1a1a1a; border: 1px solid #333; color: var(--white); font-size: 0.75rem; font-family: 'Inter', sans-serif; }
+.custom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.custom-form button { width: 100%; padding: 8px; border-radius: 4px; border: none; background: var(--orange); color: var(--black); font-weight: 800; font-size: 0.68rem; letter-spacing: 1px; text-transform: uppercase; cursor: pointer; margin-top: 2px; }
+
+.meal-tags { display: flex; gap: 0.4rem; margin-bottom: 0.9rem; flex-wrap: wrap; }
+.meal-tag { font-size: 0.6rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 5px 11px; border-radius: 20px; border: 1px solid #2a2a2a; background: #111; color: var(--grey); cursor: pointer; transition: all 0.15s; font-family: 'Inter', sans-serif; }
+.meal-tag.active { background: var(--orange); color: var(--black); border-color: var(--orange); }
+.meal-tag:hover:not(.active) { border-color: var(--grey2); color: var(--light); }
+
+.food-entries { display: flex; flex-direction: column; gap: 0.5rem; }
+.food-entry { background: #111; border: 1px solid #1e1e1e; border-left: 3px solid var(--orange); border-radius: 5px; padding: 0.65rem 0.85rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.food-entry-left { display: flex; flex-direction: column; gap: 1px; flex: 1; min-width: 0; }
+.food-entry-top { display: flex; align-items: center; gap: 0.5rem; }
+.food-entry-meal { font-size: 0.55rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--orange); background: rgba(255,107,0,0.1); padding: 2px 6px; border-radius: 3px; flex-shrink: 0; }
+.food-entry-name { font-size: 0.78rem; color: var(--light); font-weight: 600; }
+.food-entry-brand { font-size: 0.56rem; color: var(--orange); text-transform: uppercase; letter-spacing: 0.5px; }
+.food-entry-macro { font-size: 0.62rem; color: var(--grey); }
+.food-entry-cal { font-family: 'Bebas Neue', sans-serif; font-size: 1.1rem; color: var(--white); white-space: nowrap; }
+.food-entry-del { background: none; border: none; color: var(--grey2); font-size: 1rem; cursor: pointer; line-height: 1; padding: 2px 6px; transition: color 0.15s; flex-shrink: 0; }
+.food-entry-del:hover { color: #ef4444; }
+.food-log-empty { font-size: 0.78rem; color: var(--grey2); text-align: center; padding: 1.5rem 0; font-style: italic; }
+
+@media (max-width: 700px) {
+  .hero-name { font-size: 2rem; }
+  .info-grid { grid-template-columns: 1fr; }
+  .hero-stats { gap: 1rem; }
+  .tab { padding: 0.8rem 0.75rem; font-size: 0.58rem; }
+  .content { padding: 1.25rem 1rem; }
+  .set-inputs { gap: 0.3rem; }
+  .weight-input { width: 50px; }
+  .rule-card { flex-direction: column; gap: 0.25rem; }
+  .rule-num { font-size: 1.8rem; }
+  .stat-divider { display: none; }
+  .goals-strip-inner { gap: 0.75rem; }
+  .macro-totals-row { grid-template-columns: repeat(2,1fr); }
+  .targets-form { grid-template-columns: repeat(2,1fr); }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="logo">CRUNCH <span>FITNESS</span><span class="logo-sub">Lake Nona · Personal Training</span></div>
+    <div class="header-right">
+      <div class="sync-badge" id="syncBadge"><span class="sync-dot" id="syncDot"></span><span id="syncText">Loading…</span></div>
+      <div class="phase-badge">Foundational Strength Phase</div>
+      <div class="badge">Client Program</div>
+    </div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-label">Custom Training Program — Built for You</div>
+    <div class="hero-name">ALLYSON <span class="accent">DUARTE</span></div>
+    <div class="hero-desc">
+      Glute & hamstring emphasis · Balanced upper body strength · Quad development · 3-Day structured split built to strengthen your lower body while keeping your upper body on track.
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-val">3</div><div class="stat-label">Training Days</div></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><div class="stat-val">~50<sup>min</sup></div><div class="stat-label">Per Session</div></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><div class="stat-val">2×</div><div class="stat-label">Lower Body Days</div></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><div class="stat-val">1×</div><div class="stat-label">Upper Body Day</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="goals-strip">
+  <div class="goals-strip-inner">
+    <div class="goal-pill"><div class="goal-dot"></div>Stronger, more developed glutes & hamstrings</div>
+    <div class="goal-pill"><div class="goal-dot"></div>Balanced, well-rounded upper body strength</div>
+    <div class="goal-pill"><div class="goal-dot"></div>Quad strength & lower-body stability</div>
+    <div class="goal-pill"><div class="goal-dot"></div>Confident, controlled movement every session</div>
+  </div>
+</div>
+
+<div id="connTestStrip">
+  <span style="font-size:0.62rem;font-weight:700;letter-spacing:2px;color:#555;text-transform:uppercase;">Data Sync</span>
+  <span id="connStatus" style="font-size:0.7rem;color:#555;font-weight:600;">Not tested yet</span>
+  <button onclick="testConnection()" style="background:none;border:1px solid #333;color:#888;font-size:0.6rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:4px;cursor:pointer;font-family:Inter,sans-serif;">TEST CONNECTION</button>
+</div>
+
+<div class="tabs-wrapper">
+  <div class="tabs">
+    <button class="tab active" onclick="switchTab('day1',this)">Day 1<span class="tab-sub">Glutes & Hamstrings</span></button>
+    <button class="tab" onclick="switchTab('day2',this)">Day 2<span class="tab-sub">Upper Body</span></button>
+    <button class="tab" onclick="switchTab('day3',this)">Day 3<span class="tab-sub">Quads & Glutes</span></button>
+    <button class="tab" onclick="switchTab('progress',this)">Progress</button>
+    <button class="tab" onclick="switchTab('nutrition',this)">Nutrition</button>
+    <button class="tab" onclick="switchTab('cardio',this)">Cardio</button>
+    <button class="tab" onclick="switchTab('recovery',this)">Recovery</button>
+    <button class="tab" onclick="switchTab('rules',this)">Rules &amp; Expectations</button>
+    <button class="tab" onclick="switchTab('notes',this)">Session Notes</button>
+  </div>
+</div>
+
+<div class="content">
+
+<!-- ═══════════ DAY 1 — GLUTES & HAMSTRINGS ═══════════ -->
+<div id="day1" class="section active">
+  <div class="section-header">
+    <div class="section-eyebrow">Training Day 01 · Lower Body</div>
+    <div class="section-title">GLUTES &amp; HAMSTRINGS</div>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-header warmup-hdr" onclick="togglePhase(this)">
+      <div class="phase-header-left"><div class="phase-label green">WU</div><div><div class="phase-title green">Warm-Up</div><div class="phase-sub green">Hip &amp; Glute Activation · ~6 min</div></div></div>
+      <div class="phase-toggle green open">+</div>
+    </div>
+    <div class="phase-body">
+      <div class="pill-section"><div class="pill-grid">
+        <div class="pill-item warm"><div><div class="pill-text">Treadmill Walk</div><div class="pill-sets">3–5 minutes</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=treadmill+walk+warm+up+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Hip CARs</div><div class="pill-sets">5 reps each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=hip+CARs+controlled+articular+rotation+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Elephant Walks</div><div class="pill-sets">8 reps each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=elephant+walk+hamstring+stretch+warm+up+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Glute Bridges</div><div class="pill-sets">15 reps</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=glute+bridge+activation+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Bodyweight Box Squats</div><div class="pill-sets">10 reps</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=bodyweight+box+squat+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-header" onclick="togglePhase(this)">
+      <div class="phase-header-left"><div class="phase-label">A</div><div><div class="phase-title">Main Workout</div><div class="phase-sub">Glutes &amp; Hamstrings · Strength + Hypertrophy</div></div></div>
+      <div class="phase-toggle open">+</div>
+    </div>
+    <div class="phase-body">
+      <div class="ex-section">
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">01</div>
+            <div class="ex-info">
+              <div class="ex-name">Hip Thrust Machine</div>
+              <div class="ex-sets-line"><span class="ex-sets">3 sets × 8–10 reps</span><span class="rest-pill">⏱ Rest 90–120 sec</span></div>
+              <div class="ex-note">Primary glute compound</div>
+            </div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=hip+thrust+machine+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d1e1histbtn" onclick="toggleHistory('d1e1')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d1e1histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d1e1s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d1e1s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d1e1s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d1e1histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Squeeze glutes hard at top for 1 sec." id="d1e1note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d1e1saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d1e1', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">02</div>
+            <div class="ex-info">
+              <div class="ex-name">Seated Good Morning</div>
+              <div class="ex-sets-line"><span class="ex-sets">3 sets × 10–12 reps</span><span class="rest-pill">⏱ Rest 75–90 sec</span></div>
+              <div class="ex-note">Learn the hip hinge safely</div>
+            </div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=seated+good+morning+machine+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d1e2histbtn" onclick="toggleHistory('d1e2')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d1e2histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d1e2s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d1e2s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d1e2s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d1e2histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Slow, controlled hinge — flat back the whole way." id="d1e2note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d1e2saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d1e2', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">03</div>
+            <div class="ex-info">
+              <div class="ex-name">Step-Ups</div>
+              <div class="ex-sets-line"><span class="ex-sets">3 sets × 10 reps each leg</span><span class="rest-pill">⏱ Rest 75–90 sec</span></div>
+              <div class="ex-note">Glutes + quads + balance</div>
+            </div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=step+up+exercise+tutorial+form+dumbbell" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d1e3histbtn" onclick="toggleHistory('d1e3')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d1e3histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d1e3s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d1e3s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d1e3s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d1e3histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Drive through the heel, avoid pushing off back foot." id="d1e3note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d1e3saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d1e3', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">04</div>
+            <div class="ex-info">
+              <div class="ex-name">Seated Hamstring Curl</div>
+              <div class="ex-sets-line"><span class="ex-sets">3 sets × 10–12 reps</span><span class="rest-pill">⏱ Rest 60–75 sec</span></div>
+              <div class="ex-note">Hamstrings</div>
+            </div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=seated+hamstring+curl+machine+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d1e4histbtn" onclick="toggleHistory('d1e4')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d1e4histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d1e4s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d1e4s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d1e4s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d1e4histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Full stretch at bottom, pause and squeeze at top." id="d1e4note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d1e4saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d1e4', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">05</div>
+            <div class="ex-info">
+              <div class="ex-name">Hip Abduction Machine</div>
+              <div class="ex-sets-line"><span class="ex-sets">2–3 sets × 12–15 reps</span><span class="rest-pill">⏱ Rest 60 sec</span></div>
+              <div class="ex-note">Glute medius</div>
+            </div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=hip+abduction+machine+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d1e5histbtn" onclick="toggleHistory('d1e5')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d1e5histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d1e5s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d1e5s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d1e5s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d1e5histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Lean torso slightly forward to bias glute medius." id="d1e5note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d1e5saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d1e5', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-header cooldown-hdr" onclick="togglePhase(this)">
+      <div class="phase-header-left"><div class="phase-label blue">CD</div><div><div class="phase-title blue">Cool-Down</div><div class="phase-sub blue">Lower Body Stretch · ~5 min</div></div></div>
+      <div class="phase-toggle blue open">+</div>
+    </div>
+    <div class="phase-body">
+      <div class="pill-section"><div class="pill-grid">
+        <div class="pill-item cool"><div><div class="pill-text">90/90 Breathing</div><div class="pill-sets">5 deep breaths</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=90+90+breathing+exercise+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item cool"><div><div class="pill-text">Figure 4 Stretch</div><div class="pill-sets">30 sec each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=figure+4+piriformis+glute+stretch+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item cool"><div><div class="pill-text">Seated Hamstring Stretch</div><div class="pill-sets">30 sec each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=seated+hamstring+stretch+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item cool"><div><div class="pill-text">Hip Flexor Stretch</div><div class="pill-sets">30 sec each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=hip+flexor+stretch+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+      </div></div>
+    </div>
+  </div>
+
+  <button class="complete-day-btn" id="completeBtn1" onclick="markDayComplete(1, this)">Mark Day 1 Complete</button>
+</div>
+
+<!-- ═══════════ DAY 2 — UPPER BODY ═══════════ -->
+<div id="day2" class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Training Day 02 · Upper Body</div>
+    <div class="section-title">UPPER BODY</div>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-header warmup-hdr" onclick="togglePhase(this)">
+      <div class="phase-header-left"><div class="phase-label green">WU</div><div><div class="phase-title green">Warm-Up</div><div class="phase-sub green">Shoulder &amp; Scap Prep · ~5 min</div></div></div>
+      <div class="phase-toggle green open">+</div>
+    </div>
+    <div class="phase-body">
+      <div class="pill-section"><div class="pill-grid">
+        <div class="pill-item warm"><div><div class="pill-text">Band Pull-Aparts</div><div class="pill-sets">15 reps</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=band+pull+aparts+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Shoulder CARs</div><div class="pill-sets">5 reps each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=shoulder+CARs+controlled+articular+rotations+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Cat-Cow</div><div class="pill-sets">8 reps</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=cat+cow+spine+mobility+tutorial+yoga" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Wall Slides</div><div class="pill-sets">10 reps</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=wall+slides+shoulder+mobility+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-header" onclick="togglePhase(this)">
+      <div class="phase-header-left"><div class="phase-label">A</div><div><div class="phase-title">Main Workout</div><div class="phase-sub">Upper Body · Strength + Hypertrophy</div></div></div>
+      <div class="phase-toggle open">+</div>
+    </div>
+    <div class="phase-body">
+      <div class="ex-section">
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">01</div>
+            <div class="ex-info"><div class="ex-name">Lat Pulldown</div><div class="ex-sets-line"><span class="ex-sets">3 sets × 8–10 reps</span><span class="rest-pill">⏱ Rest 90 sec</span></div></div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=lat+pulldown+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d2e1histbtn" onclick="toggleHistory('d2e1')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d2e1histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d2e1s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d2e1s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d2e1s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d2e1histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Elbows drive down and back, avoid leaning too far." id="d2e1note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d2e1saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d2e1', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">02</div>
+            <div class="ex-info"><div class="ex-name">Seated Cable Row</div><div class="ex-sets-line"><span class="ex-sets">3 sets × 10 reps</span><span class="rest-pill">⏱ Rest 75–90 sec</span></div></div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=seated+cable+row+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d2e2histbtn" onclick="toggleHistory('d2e2')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d2e2histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d2e2s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d2e2s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d2e2s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d2e2histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Squeeze shoulder blades together at the finish." id="d2e2note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d2e2saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d2e2', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">03</div>
+            <div class="ex-info"><div class="ex-name">Machine Chest Press</div><div class="ex-sets-line"><span class="ex-sets">3 sets × 8–10 reps</span><span class="rest-pill">⏱ Rest 90 sec</span></div></div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=machine+chest+press+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d2e3histbtn" onclick="toggleHistory('d2e3')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d2e3histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d2e3s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d2e3s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d2e3s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d2e3histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Full range, control the negative." id="d2e3note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d2e3saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d2e3', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">04</div>
+            <div class="ex-info"><div class="ex-name">Machine Shoulder Press</div><div class="ex-sets-line"><span class="ex-sets">3 sets × 10 reps</span><span class="rest-pill">⏱ Rest 75–90 sec</span></div></div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=machine+shoulder+press+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d2e4histbtn" onclick="toggleHistory('d2e4')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d2e4histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d2e4s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d2e4s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d2e4s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d2e4histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Avoid shrugging — keep traps relaxed." id="d2e4note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d2e4saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d2e4', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">05</div>
+            <div class="ex-info"><div class="ex-name">Machine Lateral Raise</div><div class="ex-sets-line"><span class="ex-sets">2–3 sets × 12–15 reps</span><span class="rest-pill">⏱ Rest 60 sec</span></div></div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=machine+lateral+raise+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d2e5histbtn" onclick="toggleHistory('d2e5')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d2e5histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d2e5s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d2e5s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d2e5s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d2e5histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Slow tempo, lead with the elbow not the hand." id="d2e5note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d2e5saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d2e5', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">06</div>
+            <div class="ex-info"><div class="ex-name">Dead Bug</div><div class="ex-sets-line"><span class="ex-sets">3 sets × 10 reps each side</span><span class="rest-pill">⏱ Rest 45 sec</span></div></div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=dead+bug+exercise+core+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d2e6histbtn" onclick="toggleHistory('d2e6')"><span class="hist-caret">▸</span>📝 Reps Completed<span class="hist-count" id="d2e6histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="reps" id="d2e6s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="reps" id="d2e6s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="reps" id="d2e6s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d2e6histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Keep low back pressed to the floor the whole set." id="d2e6note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d2e6saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d2e6', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-header cooldown-hdr" onclick="togglePhase(this)">
+      <div class="phase-header-left"><div class="phase-label blue">CD</div><div><div class="phase-title blue">Cool-Down</div><div class="phase-sub blue">Upper Body Stretch · ~5 min</div></div></div>
+      <div class="phase-toggle blue open">+</div>
+    </div>
+    <div class="phase-body">
+      <div class="pill-section"><div class="pill-grid">
+        <div class="pill-item cool"><div><div class="pill-text">Doorway Chest Stretch</div><div class="pill-sets">30 sec each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=doorway+chest+stretch+pec+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item cool"><div><div class="pill-text">Lat Stretch</div><div class="pill-sets">30 sec each side · hold onto a rack or bench</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=lat+stretch+rack+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item cool"><div><div class="pill-text">Upper Trap Stretch</div><div class="pill-sets">30 sec each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=upper+trapezius+neck+stretch+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item cool"><div><div class="pill-text">Child's Pose</div><div class="pill-sets">30–45 sec</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=child+pose+yoga+relaxation+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+      </div></div>
+    </div>
+  </div>
+
+  <button class="complete-day-btn" id="completeBtn2" onclick="markDayComplete(2, this)">Mark Day 2 Complete</button>
+</div>
+
+<!-- ═══════════ DAY 3 — QUADS & GLUTES ═══════════ -->
+<div id="day3" class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Training Day 03 · Lower Body</div>
+    <div class="section-title">QUADS &amp; GLUTES</div>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-header warmup-hdr" onclick="togglePhase(this)">
+      <div class="phase-header-left"><div class="phase-label green">WU</div><div><div class="phase-title green">Warm-Up</div><div class="phase-sub green">Squat Pattern Prep · ~6 min</div></div></div>
+      <div class="phase-toggle green open">+</div>
+    </div>
+    <div class="phase-body">
+      <div class="pill-section"><div class="pill-grid">
+        <div class="pill-item warm"><div><div class="pill-text">Treadmill Walk</div><div class="pill-sets">3–5 minutes</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=treadmill+walk+warm+up+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Hip CARs</div><div class="pill-sets">5 reps each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=hip+CARs+controlled+articular+rotation+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">World's Greatest Stretch</div><div class="pill-sets">5 reps each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=worlds+greatest+stretch+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Bodyweight Squats</div><div class="pill-sets">10 reps</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=bodyweight+squat+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item warm"><div><div class="pill-text">Glute Bridges</div><div class="pill-sets">15 reps</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=glute+bridge+activation+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-header" onclick="togglePhase(this)">
+      <div class="phase-header-left"><div class="phase-label">A</div><div><div class="phase-title">Main Workout</div><div class="phase-sub">Quads &amp; Glutes · Strength + Hypertrophy</div></div></div>
+      <div class="phase-toggle open">+</div>
+    </div>
+    <div class="phase-body">
+      <div class="ex-section">
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">01</div>
+            <div class="ex-info">
+              <div class="ex-name">Goblet Box Squat</div>
+              <div class="ex-sets-line"><span class="ex-sets">3 sets × 8–10 reps</span><span class="rest-pill">⏱ Rest 90–120 sec</span></div>
+              <div class="ex-note">Primary squat pattern</div>
+            </div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=goblet+box+squat+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d3e1histbtn" onclick="toggleHistory('d3e1')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d3e1histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d3e1s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d3e1s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d3e1s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d3e1histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Tap the box lightly, chest stays tall." id="d3e1note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d3e1saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d3e1', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">02</div>
+            <div class="ex-info">
+              <div class="ex-name">Leg Press</div>
+              <div class="ex-sets-line"><span class="ex-sets">3 sets × 10–12 reps</span><span class="rest-pill">⏱ Rest 2 min</span></div>
+              <div class="ex-note">Heavy lower-body compound</div>
+            </div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=leg+press+machine+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d3e2histbtn" onclick="toggleHistory('d3e2')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d3e2histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d3e2s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d3e2s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d3e2s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d3e2histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Full range, knees track over toes." id="d3e2note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d3e2saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d3e2', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">03</div>
+            <div class="ex-info">
+              <div class="ex-name">Leg Extension</div>
+              <div class="ex-sets-line"><span class="ex-sets">3 sets × 10–12 reps</span><span class="rest-pill">⏱ Rest 60–75 sec</span></div>
+              <div class="ex-note">Quads</div>
+            </div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=leg+extension+machine+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d3e3histbtn" onclick="toggleHistory('d3e3')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d3e3histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d3e3s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d3e3s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d3e3s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d3e3histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Pause and squeeze quads at the top." id="d3e3note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d3e3saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d3e3', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">04</div>
+            <div class="ex-info">
+              <div class="ex-name">45° Back Extension (Glute Bias)</div>
+              <div class="ex-sets-line"><span class="ex-sets">3 sets × 10–12 reps</span><span class="rest-pill">⏱ Rest 75 sec</span></div>
+              <div class="ex-note">Posterior chain</div>
+            </div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=45+degree+back+extension+glute+bias+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d3e4histbtn" onclick="toggleHistory('d3e4')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d3e4histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs / BW" id="d3e4s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs / BW" id="d3e4s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs / BW" id="d3e4s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d3e4histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Round through the upper back slightly, squeeze glutes at top." id="d3e4note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d3e4saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d3e4', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+        <div class="exercise">
+          <div class="ex-top">
+            <div class="ex-num">05</div>
+            <div class="ex-info"><div class="ex-name">Standing Calf Raise</div><div class="ex-sets-line"><span class="ex-sets">3 sets × 12–15 reps</span><span class="rest-pill">⏱ Rest 45–60 sec</span></div></div>
+            <div class="ex-actions"><a class="video-btn" href="https://www.youtube.com/results?search_query=standing+calf+raise+machine+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+          </div>
+          <div class="weight-log">
+            <button class="weight-log-label-btn" id="d3e5histbtn" onclick="toggleHistory('d3e5')"><span class="hist-caret">▸</span>📝 Weight Log<span class="hist-count" id="d3e5histcount">0</span></button>
+            <div class="set-inputs">
+              <div class="set-entry"><span class="set-label">S1</span><input class="weight-input" type="number" placeholder="lbs" id="d3e5s1"/></div>
+              <div class="set-entry"><span class="set-label">S2</span><input class="weight-input" type="number" placeholder="lbs" id="d3e5s2"/></div>
+              <div class="set-entry"><span class="set-label">S3</span><input class="weight-input" type="number" placeholder="lbs" id="d3e5s3"/></div>
+            </div>
+          </div>
+          <div class="history-panel" id="d3e5histpanel"><div class="history-empty">No past sessions logged yet</div></div>
+          <textarea class="log-note-field" placeholder="Notes... e.g. Full stretch at bottom, pause at top." id="d3e5note"></textarea>
+          <div class="log-save-row"><span class="saved-tag" id="d3e5saved">✓ Saved</span><button class="save-log-btn" onclick="saveExercise('d3e5', this)">SAVE WEIGHTS</button></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-header cooldown-hdr" onclick="togglePhase(this)">
+      <div class="phase-header-left"><div class="phase-label blue">CD</div><div><div class="phase-title blue">Cool-Down</div><div class="phase-sub blue">Lower Body Stretch · ~5 min</div></div></div>
+      <div class="phase-toggle blue open">+</div>
+    </div>
+    <div class="phase-body">
+      <div class="pill-section"><div class="pill-grid">
+        <div class="pill-item cool"><div><div class="pill-text">Standing Quad Stretch</div><div class="pill-sets">30 sec each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=standing+quad+stretch+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item cool"><div><div class="pill-text">Hip Flexor Stretch</div><div class="pill-sets">30 sec each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=hip+flexor+stretch+tutorial+form" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item cool"><div><div class="pill-text">Figure 4 Stretch</div><div class="pill-sets">30 sec each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=figure+4+piriformis+glute+stretch+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+        <div class="pill-item cool"><div><div class="pill-text">Calf Stretch</div><div class="pill-sets">30 sec each side</div></div><a class="video-btn" href="https://www.youtube.com/results?search_query=standing+calf+stretch+wall+tutorial" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>WATCH</a></div>
+      </div></div>
+    </div>
+  </div>
+
+  <button class="complete-day-btn" id="completeBtn3" onclick="markDayComplete(3, this)">Mark Day 3 Complete</button>
+</div>
+
+<!-- ═══════════ PROGRESS ═══════════ -->
+<div id="progress" class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Consistency Is the Whole Game</div>
+    <div class="section-title">PROGRESS CHECK</div>
+  </div>
+
+  <div class="streak-card">
+    <div class="streak-num" id="streakNum">0</div>
+    <div class="streak-lbl">Workouts Completed</div>
+    <div class="week-grid" id="weekGrid"></div>
+  </div>
+
+  <div class="food-log-card">
+    <div class="food-log-header">
+      <div><div class="food-log-title">📏 Monthly Check-In</div><div class="food-log-sub">Weight, body fat, measurements & habits — log this roughly once a month</div></div>
+      <div><input type="date" class="food-log-date" id="checkinDate"></div>
+    </div>
+    <div class="food-log-body">
+
+      <div class="checkin-grid">
+        <div><label>Weight (lbs)</label><input type="number" step="0.1" id="ciWeight" placeholder="e.g. 148"></div>
+        <div><label>Body Fat %</label><input type="number" step="0.1" id="ciBodyFat" placeholder="e.g. 24.5"></div>
+      </div>
+
+      <div class="checkin-subhead">Measurements (inches)</div>
+      <div class="checkin-grid checkin-grid-3">
+        <div><label>Waist</label><input type="number" step="0.1" id="ciWaist" placeholder="in"></div>
+        <div><label>Hips</label><input type="number" step="0.1" id="ciHips" placeholder="in"></div>
+        <div><label>Chest</label><input type="number" step="0.1" id="ciChest" placeholder="in"></div>
+        <div><label>Left Arm</label><input type="number" step="0.1" id="ciArmL" placeholder="in"></div>
+        <div><label>Right Arm</label><input type="number" step="0.1" id="ciArmR" placeholder="in"></div>
+        <div><label>Left Thigh</label><input type="number" step="0.1" id="ciThighL" placeholder="in"></div>
+        <div><label>Right Thigh</label><input type="number" step="0.1" id="ciThighR" placeholder="in"></div>
+      </div>
+
+      <div class="checkin-subhead">Habits This Month</div>
+      <div class="checkin-grid checkin-grid-3">
+        <div><label>Nutrition Adherence</label>
+          <select id="ciNutrition">
+            <option value="">—</option>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Fair</option>
+            <option>Poor</option>
+          </select>
+        </div>
+        <div><label>Avg Sleep (hrs/night)</label><input type="number" step="0.1" id="ciSleepHours" placeholder="e.g. 7"></div>
+        <div><label>Sleep Quality</label>
+          <select id="ciSleepQuality">
+            <option value="">—</option>
+            <option>Great</option>
+            <option>Okay</option>
+            <option>Poor</option>
+          </select>
+        </div>
+        <div><label>Avg Water (cups/day)</label><input type="number" step="0.5" id="ciWater" placeholder="e.g. 8"></div>
+      </div>
+
+      <textarea class="log-note-field" id="ciNotes" placeholder="Notes... e.g. Felt more energized this month, sleep has been inconsistent on weekends." style="margin-top:0.75rem;min-height:60px;"></textarea>
+
+      <div class="log-save-row" style="margin-top:0.5rem;">
+        <span class="saved-tag" id="ciSaved">✓ Saved</span>
+        <button class="save-log-btn" onclick="saveCheckin()">SAVE CHECK-IN</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-eyebrow" style="margin-bottom:0.75rem;">Check-In History</div>
+  <div id="checkinHistory"></div>
+
+  <div class="section-eyebrow" style="margin:1.5rem 0 0.75rem;">Completion History</div>
+  <div id="historyList"></div>
+</div>
+
+<!-- ═══════════ NUTRITION ═══════════ -->
+<div id="nutrition" class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Your Fueling Strategy — Built Around Your Goals</div>
+    <div class="section-title">NUTRITION PROGRAM</div>
+  </div>
+
+  <div class="food-log-card">
+    <div class="food-log-header">
+      <div><div class="food-log-title">📝 Today's Food Log</div><div class="food-log-sub">Search a brand or food, or log your own — every entry tracks calories, protein, carbs &amp; fat</div></div>
+      <div><input type="date" class="food-log-date" id="foodLogDate"/></div>
+    </div>
+    <div class="food-log-body">
+
+      <div class="macro-totals-row">
+        <div class="macro-total-card">
+          <div class="macro-total-val cal" id="totalCal">0</div>
+          <div class="macro-total-label">Calories</div>
+          <div class="macro-total-goal" id="goalCalText"></div>
+          <div class="macro-bar-track"><div class="macro-bar-fill cal" id="barCal" style="width:0%"></div></div>
+        </div>
+        <div class="macro-total-card">
+          <div class="macro-total-val protein" id="totalProtein">0g</div>
+          <div class="macro-total-label">Protein</div>
+          <div class="macro-total-goal" id="goalProteinText"></div>
+          <div class="macro-bar-track"><div class="macro-bar-fill protein" id="barProtein" style="width:0%"></div></div>
+        </div>
+        <div class="macro-total-card">
+          <div class="macro-total-val carbs" id="totalCarbs">0g</div>
+          <div class="macro-total-label">Carbs</div>
+          <div class="macro-total-goal" id="goalCarbsText"></div>
+          <div class="macro-bar-track"><div class="macro-bar-fill carbs" id="barCarbs" style="width:0%"></div></div>
+        </div>
+        <div class="macro-total-card">
+          <div class="macro-total-val fat" id="totalFat">0g</div>
+          <div class="macro-total-label">Fat</div>
+          <div class="macro-total-goal" id="goalFatText"></div>
+          <div class="macro-bar-track"><div class="macro-bar-fill fat" id="barFat" style="width:0%"></div></div>
+        </div>
+      </div>
+
+      <div class="targets-toggle" id="targetsToggle">⚙ Set daily targets</div>
+      <div class="targets-form" id="targetsForm">
+        <div><label>Calories</label><input type="number" id="goalCal" placeholder="e.g. 1900"></div>
+        <div><label>Protein (g)</label><input type="number" id="goalProtein" placeholder="e.g. 130"></div>
+        <div><label>Carbs (g)</label><input type="number" id="goalCarbs" placeholder="e.g. 190"></div>
+        <div><label>Fat (g)</label><input type="number" id="goalFat" placeholder="e.g. 60"></div>
+      </div>
+
+      <div class="meal-tags" id="mealTags">
+        <button class="meal-tag active" data-meal="Breakfast" onclick="selectMeal(this)">🌅 Breakfast</button>
+        <button class="meal-tag" data-meal="Snack" onclick="selectMeal(this)">🍎 Snack</button>
+        <button class="meal-tag" data-meal="Lunch" onclick="selectMeal(this)">🍽️ Lunch</button>
+        <button class="meal-tag" data-meal="Pre-Workout" onclick="selectMeal(this)">⚡ Pre-Workout</button>
+        <button class="meal-tag" data-meal="Post-Workout" onclick="selectMeal(this)">💪 Post-Workout</button>
+        <button class="meal-tag" data-meal="Dinner" onclick="selectMeal(this)">🌙 Dinner</button>
+        <button class="meal-tag" data-meal="Before Bed" onclick="selectMeal(this)">🌃 Before Bed</button>
+      </div>
+
+      <div class="search-wrap">
+        <input type="text" class="search-input" id="foodSearch" placeholder="Search food or brand — e.g. Quest, Chobani, chicken breast…" autocomplete="off">
+        <div class="search-results" id="searchResults"></div>
+      </div>
+
+      <div class="custom-toggle" id="customToggle">+ Log a custom food not in the list</div>
+      <div class="custom-form" id="customForm">
+        <input type="text" id="cfBrand" placeholder="Brand (optional, e.g. Kirkland)">
+        <input type="text" id="cfName" placeholder="Food name">
+        <input type="text" id="cfServing" placeholder="Serving size (e.g. 1 cup / 100g)">
+        <div class="custom-grid">
+          <input type="number" id="cfCal" placeholder="Calories">
+          <input type="number" id="cfProtein" placeholder="Protein (g)">
+          <input type="number" id="cfCarbs" placeholder="Carbs (g)">
+          <input type="number" id="cfFat" placeholder="Fat (g)">
+        </div>
+        <button id="cfAdd">Add to Log</button>
+      </div>
+
+      <div class="food-entries" id="foodEntries">
+        <div class="food-log-empty" id="foodEmptyMsg">No meals logged yet today — search above to add your first item</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="alert-banner">
+    <div class="alert-banner-label">🎯 The Foundation</div>
+    <ul class="alert-banner-list">
+      <li>Protein is the non-negotiable — it's the raw material your muscles rebuild from after every session.</li>
+      <li>Carbs fuel your training. Don't cut them just because a workout felt easy — they refill what you used.</li>
+      <li>Consistency across the week matters more than any single "perfect" day of eating.</li>
+    </ul>
+  </div>
+
+  <div class="info-grid">
+    <div class="info-card">
+      <div class="info-card-label">🥩 Protein — Priority Every Day</div>
+      <ul class="info-card-list">
+        <li>Spread protein across 4–5 meals rather than one big serving</li>
+        <li>Chicken breast, ground turkey, or lean beef — 4–6oz per main meal</li>
+        <li>Greek yogurt or cottage cheese for fast, low-effort protein</li>
+        <li>A shake within 30–45 minutes after training helps recovery</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <div class="info-card-label">🌾 Carbohydrates — Training Fuel</div>
+      <ul class="info-card-list">
+        <li>Rice, oats, sweet potato, and fruit are your main sources</li>
+        <li>A carb + protein combo 60–90 min before training keeps energy steady</li>
+        <li>Post-workout carbs help refill what your muscles used during the session</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <div class="info-card-label">🥑 Fats — Hormones &amp; Recovery</div>
+      <ul class="info-card-list">
+        <li>Avocado, olive oil, nuts, and nut butters in moderate amounts daily</li>
+        <li>Keep fats lighter right before training — they slow digestion</li>
+        <li>Salmon is a great combined protein + fat source, 1–2x per week</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <div class="info-card-label">💧 Hydration</div>
+      <ul class="info-card-list">
+        <li>Aim for at least 2.5–3L of water daily, more on training days</li>
+        <li>A glass of water first thing in the morning before coffee</li>
+        <li>Pale yellow urine is a good sign you're hydrated — dark means drink more</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ CARDIO ═══════════ -->
+<div id="cardio" class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Cardiovascular Strategy — Supporting, Not Competing With, Your Training</div>
+    <div class="section-title">CARDIO PROGRAM</div>
+  </div>
+
+  <div class="alert-banner">
+    <div class="alert-banner-label">⚠️ Keep It Purposeful</div>
+    <ul class="alert-banner-list">
+      <li>Cardio should support your strength training, not eat into your recovery from it.</li>
+      <li>Too much cardio on top of a 3-day lifting split can slow strength progress and add to overall fatigue.</li>
+      <li>Cardio always comes after weights, never before — you want full energy for the lifting session.</li>
+    </ul>
+  </div>
+
+  <div class="info-grid">
+    <div class="info-card">
+      <div class="info-card-label">🚶 Incline Treadmill Walk — Primary Tool</div>
+      <ul class="info-card-list">
+        <li>2–3x per week, 20–25 minutes, after a lifting session</li>
+        <li>Incline 8–10% · Speed 3.0–3.5 mph · stay conversational pace</li>
+        <li>Target heart rate roughly 120–135 bpm — steady, not maxed out</li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <div class="info-card-label">📅 Weekly Layout</div>
+      <ul class="info-card-list">
+        <li>Day 1 or Day 3 (lower body days): optional 20 min post-session walk</li>
+        <li>Day 2 (upper body): cardio optional, lower priority</li>
+        <li>Off days: casual walking is fine, no structured cardio required</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ RECOVERY ═══════════ -->
+<div id="recovery" class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Rest, Repair &amp; Grow — Where the Real Work Happens</div>
+    <div class="section-title">RECOVERY PROGRAM</div>
+  </div>
+
+  <div class="alert-banner">
+    <div class="alert-banner-label">💡 The Truth About Building Strength</div>
+    <ul class="alert-banner-list">
+      <li>Training breaks muscle down — recovery is where it actually rebuilds and gets stronger.</li>
+      <li>Skimping on sleep or protein blunts the results of even a perfectly executed training plan.</li>
+    </ul>
+  </div>
+
+  <div class="rec-grid">
+    <div class="rec-card">
+      <div class="rec-icon">😴</div>
+      <div class="rec-title">Sleep — Your Primary Recovery Tool</div>
+      <div class="rec-body">Aim for 7–9 hours nightly, especially after training days. Deep sleep is when growth hormone peaks and muscle tissue repairs. Poor sleep raises cortisol and blunts progress even when training and nutrition are dialed in.</div>
+    </div>
+    <div class="rec-card">
+      <div class="rec-icon">⚡</div>
+      <div class="rec-title">Recovery Tools at Crunch</div>
+      <div class="rec-body">Compression boots after lower body days (Day 1 and Day 3) help flush soreness. A massage gun on glutes, hamstrings, and shoulders post-training loosens tight tissue. Use what's available — it adds up over a training block.</div>
+    </div>
+    <div class="rec-card">
+      <div class="rec-icon">🧘</div>
+      <div class="rec-title">Hip &amp; Glute Mobility</div>
+      <div class="rec-body">With two lower-body days per week, hip mobility matters. 10 minutes 2–3x weekly on hip flexor and glute stretches keeps your squat and hinge patterns clean and reduces tightness building up over the week.</div>
+    </div>
+    <div class="rec-card">
+      <div class="rec-icon">🍽️</div>
+      <div class="rec-title">Nutrition Timing</div>
+      <div class="rec-body">The post-training window (30–45 min) is when your body is most primed to use protein and carbs for recovery. Don't skip that meal or shake, even on busy days.</div>
+    </div>
+    <div class="rec-card">
+      <div class="rec-icon">📆</div>
+      <div class="rec-title">Weekly Structure</div>
+      <div class="rec-body">3 training days, 4 recovery days. Rest days aren't wasted — they're when the muscle you trained actually adapts and grows stronger. Light walking is fine; heavy cardio or another lifting session is not.</div>
+    </div>
+    <div class="rec-card">
+      <div class="rec-icon">🚨</div>
+      <div class="rec-title">Signs You Need More Recovery</div>
+      <div class="rec-body">Weights that felt manageable last week suddenly feeling much harder, waking up tired despite enough sleep, or persistent joint (not muscle) soreness are all signals to take an extra rest day and check back in.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ RULES & EXPECTATIONS ═══════════ -->
+<div id="rules" class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Non-Negotiables — Read This Before Every Training Block</div>
+    <div class="section-title">RULES &amp; REALISTIC EXPECTATIONS</div>
+  </div>
+
+  <div class="alert-banner">
+    <div class="alert-banner-label">📌 Set Expectations Right Now</div>
+    <ul class="alert-banner-list">
+      <li>Visible change takes 8–12+ weeks of consistent training and eating — not two weeks.</li>
+      <li>Strength going up week to week is proof it's working, even before the mirror shows it.</li>
+    </ul>
+  </div>
+
+  <div class="rule-card">
+    <div class="rule-num">01</div>
+    <div class="rule-content"><div class="rule-title">Progressive Overload Is What Guarantees You Grow</div><div class="rule-body">If the same weight for the same reps happens every week, your body has no reason to change. Use the weight logs on every exercise — when the top of a rep range feels easy, add a small amount of weight or an extra rep next session.</div></div>
+  </div>
+  <div class="rule-card">
+    <div class="rule-num">02</div>
+    <div class="rule-content"><div class="rule-title">Consistency Beats Perfection</div><div class="rule-body">A lower-effort session you actually show up for beats a perfect session you skip. Hit all 3 training days most weeks — that consistency compounds into real change over a training block.</div></div>
+  </div>
+  <div class="rule-card">
+    <div class="rule-num">03</div>
+    <div class="rule-content"><div class="rule-title">Form First, Weight Second</div><div class="rule-body">Every exercise here targets a specific goal — hip thrusts for glutes, seated good mornings for a safe hinge pattern, leg extensions for quad isolation. If you're cheating the movement to add weight, drop the weight and rebuild from clean form.</div></div>
+  </div>
+  <div class="rule-card">
+    <div class="rule-num">04</div>
+    <div class="rule-content"><div class="rule-title">Track Everything</div><div class="rule-body">The weight log and history on every exercise exist so you and your coach can see real progress over time — not guess at it. A quick note after each set (how it felt, what to adjust) makes next session sharper.</div></div>
+  </div>
+  <div class="rule-card">
+    <div class="rule-num">05</div>
+    <div class="rule-content"><div class="rule-title">Sleep and Protein Are Part of the Program</div><div class="rule-body">Training hard on 5 hours of sleep and 60g of protein a day gets a fraction of the results the same training would with proper recovery. Treat both with the same seriousness as showing up to your session.</div></div>
+  </div>
+
+  <hr class="divider"/>
+
+  <div class="timeline-block">
+    <div class="timeline-header"><div><div class="timeline-header-title">Phase 1: Foundation</div><div class="timeline-header-period">Weeks 1–8 · Current Phase</div></div></div>
+    <div class="timeline-body">
+      <ul class="timeline-list">
+        <li>Master the 3-day split and every movement pattern before adding heavy load</li>
+        <li>Log weight used for every exercise, every session</li>
+        <li>Hit protein targets most days — consistency, not perfection</li>
+        <li>Check in with your coach at Week 4 to reassess load and volume</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ SESSION NOTES ═══════════ -->
+<div id="notes" class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Training Log — Your Personal Record</div>
+    <div class="section-title">SESSION NOTES</div>
+  </div>
+
+  <div class="notes-area">
+    <div class="notes-area-header"><div class="notes-area-title">Existing Notes</div><div class="notes-area-sub">Logged from previous sessions</div></div>
+    <div class="notes-body" id="existingNotesBody"></div>
+  </div>
+
+  <div class="notes-area">
+    <div class="notes-area-header"><div class="notes-area-title">Add a Session Note</div><div class="notes-area-sub">Log how the session felt, weights used, anything to remember</div></div>
+    <div class="notes-body">
+      <textarea class="session-note-input" id="newNote" placeholder="e.g. Day 1 — hip thrust felt strong today, ready to add weight next week..."></textarea>
+      <button class="save-note-btn" onclick="saveNote()">SAVE NOTE</button>
+      <div id="notesSaved" style="margin-top:0.75rem;"></div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end .content -->
+
+<script>
+/* ════════════════════ TAB SWITCHING ════════════════════ */
+function switchTab(id, el) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  el.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* ════════════════════ ACCORDION ════════════════════ */
+function togglePhase(header) {
+  const body = header.nextElementSibling;
+  const toggle = header.querySelector('.phase-toggle');
+  if (body.classList.contains('collapsed')) { body.classList.remove('collapsed'); toggle.classList.add('open'); }
+  else { body.classList.add('collapsed'); toggle.classList.remove('open'); }
+}
+
+/* ════════════════════ STORAGE ════════════════════ */
+// Same shared Apps Script + Google Sheet backend used across all client pages.
+// Every key here is prefixed "ally_" so Allyson's data never collides with
+// Cori's, Misty's, Amanda's, or Rais's rows in the same sheet.
+const SHEET_API_URL = 'https://script.google.com/macros/s/AKfycby1suXfAeriv-1pr9MYUgAB-wYaC33b4unCUnBOytFlQvV9ErndH3T5Jt_JtvRSv7hAWg/exec';
+const CLIENT_PREFIX = 'ally_';
+
+let STORAGE_BROKEN = false;
+let ALL_VALUES_CACHE = null;
+
+function setSyncBadge(state, text) {
+  const dot = document.getElementById('syncDot');
+  const label = document.getElementById('syncText');
+  if (!dot || !label) return;
+  dot.className = 'sync-dot ' + state;
+  label.textContent = text;
+}
+
+function showStorageWarning() {
+  if (STORAGE_BROKEN) return;
+  STORAGE_BROKEN = true;
+  const banner = document.createElement('div');
+  banner.style.cssText = 'position:fixed;bottom:0;left:0;right:0;background:#7f1d1d;color:#fff;font-size:0.75rem;font-weight:700;text-align:center;padding:10px;z-index:9999;font-family:Inter,sans-serif;';
+  banner.textContent = "⚠ Saving isn't connecting right now. Check your internet connection and try again.";
+  document.body.appendChild(banner);
+}
+function clearStorageWarning() {
+  STORAGE_BROKEN = false;
+  const existing = document.querySelector('div[style*="position:fixed;bottom:0"]');
+  if (existing) existing.remove();
+}
+
+async function loadAllValuesCache() {
+  setSyncBadge('syncing', 'Syncing…');
+  try {
+    const res = await fetch(SHEET_API_URL + '?action=getall');
+    const data = await res.json();
+    ALL_VALUES_CACHE = (data && data.values) ? data.values : {};
+    clearStorageWarning();
+    setSyncBadge('synced', 'Synced');
+  } catch (e) {
+    console.error('Initial load failed', e);
+    ALL_VALUES_CACHE = {};
+    showStorageWarning();
+    setSyncBadge('offline', 'Offline');
+  }
+}
+
+async function storageGet(key) {
+  const fullKey = CLIENT_PREFIX + key;
+  if (ALL_VALUES_CACHE && Object.prototype.hasOwnProperty.call(ALL_VALUES_CACHE, fullKey)) {
+    return ALL_VALUES_CACHE[fullKey];
+  }
+  try {
+    const res = await fetch(SHEET_API_URL + '?action=get&key=' + encodeURIComponent(fullKey));
+    const data = await res.json();
+    return data && data.value !== undefined ? data.value : null;
+  } catch (e) {
+    console.error('Storage read failed for', fullKey, e);
+    return null;
+  }
+}
+
+async function storageSet(key, value) {
+  const fullKey = CLIENT_PREFIX + key;
+  try {
+    const res = await fetch(SHEET_API_URL + '?action=set&key=' + encodeURIComponent(fullKey) + '&value=' + encodeURIComponent(value));
+    const data = await res.json();
+    if (data && data.success) {
+      if (ALL_VALUES_CACHE) ALL_VALUES_CACHE[fullKey] = value;
+      clearStorageWarning();
+      return true;
+    }
+    showStorageWarning();
+    return false;
+  } catch (e) {
+    console.error('Storage save failed for', fullKey, e);
+    showStorageWarning();
+    return false;
+  }
+}
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+/* ════════════════════ WEIGHT LOG ════════════════════ */
+async function saveExercise(exKey, btn) {
+  const inputs = document.querySelectorAll('[id^="' + exKey + 's"], [id^="' + exKey + 'note"]');
+  const currentSets = {};
+  const snapshot = [];
+  let noteText = '';
+
+  inputs.forEach(input => {
+    if (input.id.includes('note')) {
+      noteText = input.value.trim();
+      currentSets[input.id] = input.value;
+    } else {
+      currentSets[input.id] = input.value;
+      if (input.value !== '') {
+        const setLabelEl = input.parentElement ? input.parentElement.querySelector('.set-label') : null;
+        const setLabel = setLabelEl ? setLabelEl.textContent : '';
+        snapshot.push({ label: setLabel, value: input.value });
+      }
+    }
+  });
+
+  const storageKey = 'exercise:' + exKey;
+  const existingRaw = await storageGet(storageKey);
+  const existing = existingRaw ? JSON.parse(existingRaw) : { history: [] };
+  const history = existing.history || [];
+
+  if (snapshot.length > 0 || noteText) {
+    const now = new Date();
+    const dateStr = now.toLocaleDateString('en-US', { month: 'numeric', day: 'numeric', year: '2-digit' });
+    const timeStr = now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+    history.unshift({ date: dateStr, time: timeStr, sets: snapshot, note: noteText });
+  }
+
+  const record = { sets: currentSets, history: history };
+  const saved = await storageSet(storageKey, JSON.stringify(record));
+
+  updateHistoryCount(exKey, history.length);
+  const panel = document.getElementById(exKey + 'histpanel');
+  if (panel && panel.classList.contains('open')) renderHistoryFromRecord(exKey, record);
+
+  const tag = document.getElementById(exKey + 'saved');
+  const originalText = btn.textContent;
+  if (saved) {
+    btn.classList.add('saved'); btn.textContent = '✓ SAVED';
+    if (tag) tag.classList.add('show');
+  } else {
+    btn.textContent = '⚠ RETRY';
+  }
+  setTimeout(() => {
+    btn.classList.remove('saved'); btn.textContent = originalText;
+    if (tag) tag.classList.remove('show');
+  }, 1800);
+}
+
+async function loadAllWeights() {
+  const exKeys = new Set();
+  document.querySelectorAll('.weight-log-label-btn').forEach(btn => exKeys.add(btn.id.replace('histbtn', '')));
+  for (const exKey of exKeys) {
+    const raw = await storageGet('exercise:' + exKey);
+    if (!raw) continue;
+    const record = JSON.parse(raw);
+    if (record.sets) {
+      Object.keys(record.sets).forEach(id => { const el = document.getElementById(id); if (el) el.value = record.sets[id]; });
+    }
+    updateHistoryCount(exKey, (record.history || []).length);
+  }
+}
+
+async function toggleHistory(exKey) {
+  const panel = document.getElementById(exKey + 'histpanel');
+  const btn = document.getElementById(exKey + 'histbtn');
+  if (!panel) return;
+  const isOpen = panel.classList.toggle('open');
+  if (btn) btn.classList.toggle('open', isOpen);
+  if (isOpen) {
+    panel.innerHTML = '<div class="history-empty">Loading...</div>';
+    const raw = await storageGet('exercise:' + exKey);
+    const record = raw ? JSON.parse(raw) : { history: [] };
+    renderHistoryFromRecord(exKey, record);
+  }
+}
+
+function renderHistoryFromRecord(exKey, record) {
+  const panel = document.getElementById(exKey + 'histpanel');
+  if (!panel) return;
+  const history = record.history || [];
+  if (history.length === 0) { panel.innerHTML = '<div class="history-empty">No past sessions logged yet</div>'; return; }
+  panel.innerHTML = history.map(h => {
+    const setsText = h.sets.length ? h.sets.map(s => (s.label ? s.label + ': ' : '') + s.value).join(' · ') : '';
+    const noteHtml = h.note ? '<div class="history-note">"' + escapeHtml(h.note) + '"</div>' : '';
+    return '<div class="history-row"><span class="history-date">' + h.date + ' · ' + h.time + '</span><div class="history-row-content">' +
+      (setsText ? '<span class="history-sets">' + escapeHtml(setsText) + '</span>' : '') + noteHtml + '</div></div>';
+  }).join('');
+}
+
+function updateHistoryCount(exKey, count) {
+  const countEl = document.getElementById(exKey + 'histcount');
+  const btnEl = document.getElementById(exKey + 'histbtn');
+  if (countEl) countEl.textContent = count;
+  if (btnEl) btnEl.classList.toggle('has-history', count > 0);
+}
+
+/* ════════════════════ SESSION NOTES ════════════════════ */
+const SESSION_NOTES_KEY = 'session_notes';
+
+async function loadSessionNotes() {
+  const raw = await storageGet(SESSION_NOTES_KEY);
+  const container = document.getElementById('existingNotesBody');
+  if (!raw) { container.innerHTML = '<div class="food-log-empty">No notes logged yet</div>'; return; }
+  const notes = JSON.parse(raw);
+  if (notes.length === 0) { container.innerHTML = '<div class="food-log-empty">No notes logged yet</div>'; return; }
+  container.innerHTML = notes.map(n => '<div class="note-entry"><div class="note-date">' + n.date + '</div>' + escapeHtml(n.text) + '</div>').join('');
+}
+
+async function saveNote() {
+  const input = document.getElementById('newNote');
+  const text = input.value.trim();
+  if (!text) return;
+  const now = new Date();
+  const dateStr = now.toLocaleDateString('en-US', { month: 'numeric', day: 'numeric', year: '2-digit' }) + ' · ' + now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+  const raw = await storageGet(SESSION_NOTES_KEY);
+  const notes = raw ? JSON.parse(raw) : [];
+  notes.unshift({ date: dateStr, text: text });
+  await storageSet(SESSION_NOTES_KEY, JSON.stringify(notes));
+  input.value = '';
+  loadSessionNotes();
+}
+
+/* ════════════════════ DAY COMPLETION / PROGRESS ════════════════════ */
+const COMPLETIONS_KEY = 'completions';
+const DAY_NAMES = { 1: 'Day 1 — Glutes & Hamstrings', 2: 'Day 2 — Upper Body', 3: 'Day 3 — Quads & Glutes' };
+
+function todayISO() { return new Date().toISOString().slice(0,10); }
+
+async function getCompletions() {
+  const raw = await storageGet(COMPLETIONS_KEY);
+  return raw ? JSON.parse(raw) : {};
+}
+
+async function markDayComplete(dayId, btn) {
+  const completions = await getCompletions();
+  const key = todayISO();
+  const list = completions[key] || [];
+  const idx = list.indexOf(dayId);
+  if (idx >= 0) list.splice(idx, 1); else list.push(dayId);
+  completions[key] = list;
+  await storageSet(COMPLETIONS_KEY, JSON.stringify(completions));
+  updateCompleteButtons(completions);
+  renderProgress(completions);
+}
+
+function updateCompleteButtons(completions) {
+  const todayList = completions[todayISO()] || [];
+  [1,2,3].forEach(id => {
+    const btn = document.getElementById('completeBtn' + id);
+    if (!btn) return;
+    if (todayList.includes(id)) { btn.classList.add('done'); btn.textContent = '✓ Day ' + id + ' Complete'; }
+    else { btn.classList.remove('done'); btn.textContent = 'Mark Day ' + id + ' Complete'; }
+  });
+}
+
+function renderProgress(completions) {
+  let total = 0;
+  const historyEntries = [];
+  Object.keys(completions).sort().reverse().forEach(date => {
+    const list = completions[date] || [];
+    total += list.length;
+    list.forEach(dayId => historyEntries.push({ date, name: DAY_NAMES[dayId] || ('Day ' + dayId) }));
+  });
+
+  const streakEl = document.getElementById('streakNum');
+  if (streakEl) streakEl.textContent = total;
+
+  const week = document.getElementById('weekGrid');
+  if (week) {
+    const labels = ['S','M','T','W','T','F','S'];
+    const now = new Date();
+    let html = '';
+    for (let i = 6; i >= 0; i--) {
+      const d = new Date(now); d.setDate(now.getDate() - i);
+      const key = d.toISOString().slice(0,10);
+      const done = (completions[key] || []).length > 0;
+      html += '<div class="week-day"><div class="dot ' + (done ? 'done' : '') + '">' + (done ? '✓' : d.getDate()) + '</div><div class="wlbl">' + labels[d.getDay()] + '</div></div>';
+    }
+    week.innerHTML = html;
+  }
+
+  const historyWrap = document.getElementById('historyList');
+  if (historyWrap) {
+    if (historyEntries.length === 0) {
+      historyWrap.innerHTML = '<div class="food-log-empty">No workouts marked complete yet — hit "Mark Day Complete" at the bottom of a workout to start your streak</div>';
+    } else {
+      historyWrap.innerHTML = historyEntries.slice(0, 25).map(h =>
+        '<div class="history-item"><div class="hd-name">' + escapeHtml(h.name) + '</div><div class="hd-date">' + h.date + '</div></div>'
+      ).join('');
+    }
+  }
+}
+
+async function initProgress() {
+  const completions = await getCompletions();
+  updateCompleteButtons(completions);
+  renderProgress(completions);
+  await initCheckins();
+}
+
+/* ── MONTHLY CHECK-IN ── */
+const CHECKINS_KEY = 'checkins';
+
+async function getCheckins() {
+  const raw = await storageGet(CHECKINS_KEY);
+  const list = raw ? JSON.parse(raw) : [];
+  return list.sort((a,b) => a.date < b.date ? 1 : -1); // newest first
+}
+
+async function saveCheckin() {
+  const date = document.getElementById('checkinDate').value || todayISO();
+  const entry = {
+    date,
+    weight: document.getElementById('ciWeight').value,
+    bodyFat: document.getElementById('ciBodyFat').value,
+    waist: document.getElementById('ciWaist').value,
+    hips: document.getElementById('ciHips').value,
+    chest: document.getElementById('ciChest').value,
+    armL: document.getElementById('ciArmL').value,
+    armR: document.getElementById('ciArmR').value,
+    thighL: document.getElementById('ciThighL').value,
+    thighR: document.getElementById('ciThighR').value,
+    nutrition: document.getElementById('ciNutrition').value,
+    sleepHours: document.getElementById('ciSleepHours').value,
+    sleepQuality: document.getElementById('ciSleepQuality').value,
+    water: document.getElementById('ciWater').value,
+    notes: document.getElementById('ciNotes').value.trim(),
+  };
+
+  let list = await getCheckins();
+  list = list.filter(e => e.date !== date); // replace same-day entry if re-saved
+  list.push(entry);
+  await storageSet(CHECKINS_KEY, JSON.stringify(list));
+
+  const tag = document.getElementById('ciSaved');
+  if (tag) { tag.classList.add('show'); setTimeout(() => tag.classList.remove('show'), 1800); }
+
+  ['ciWeight','ciBodyFat','ciWaist','ciHips','ciChest','ciArmL','ciArmR','ciThighL','ciThighR','ciNutrition','ciSleepHours','ciSleepQuality','ciWater','ciNotes'].forEach(id => document.getElementById(id).value = '');
+
+  renderCheckinHistory(await getCheckins());
+}
+
+function fmtDelta(curr, prev, lowerIsBetter) {
+  if (curr === '' || curr === undefined || prev === '' || prev === undefined) return '';
+  const c = parseFloat(curr), p = parseFloat(prev);
+  if (isNaN(c) || isNaN(p)) return '';
+  const diff = +(c - p).toFixed(1);
+  if (diff === 0) return '<span class="checkin-delta">no change</span>';
+  const good = lowerIsBetter ? diff < 0 : diff > 0;
+  const cls = good ? 'down' : 'up';
+  const sign = diff > 0 ? '+' : '';
+  return '<span class="checkin-delta ' + cls + '">' + sign + diff + ' vs last</span>';
+}
+
+function renderCheckinHistory(list) {
+  const wrap = document.getElementById('checkinHistory');
+  if (!wrap) return;
+  if (!list || list.length === 0) {
+    wrap.innerHTML = '<div class="food-log-empty">No check-ins logged yet — save your first one above</div>';
+    return;
+  }
+  wrap.innerHTML = list.map((entry, idx) => {
+    const prev = list[idx + 1]; // next item chronologically is the previous check-in since list is newest-first
+    const measurements = [];
+    if (entry.waist) measurements.push('Waist ' + entry.waist + '"');
+    if (entry.hips) measurements.push('Hips ' + entry.hips + '"');
+    if (entry.chest) measurements.push('Chest ' + entry.chest + '"');
+    if (entry.armL || entry.armR) measurements.push('Arms ' + (entry.armL||'—') + '" / ' + (entry.armR||'—') + '"');
+    if (entry.thighL || entry.thighR) measurements.push('Thighs ' + (entry.thighL||'—') + '" / ' + (entry.thighR||'—') + '"');
+
+    const habits = [];
+    if (entry.nutrition) habits.push('🍽️ Nutrition: ' + entry.nutrition);
+    if (entry.sleepHours) habits.push('😴 ' + entry.sleepHours + 'h/night' + (entry.sleepQuality ? ' · ' + entry.sleepQuality : ''));
+    if (entry.water) habits.push('💧 ' + entry.water + ' cups/day');
+
+    return '<div class="checkin-card">' +
+      '<div class="checkin-card-top"><div class="checkin-card-date">' + entry.date + '</div></div>' +
+      '<div class="checkin-stats-row">' +
+        (entry.weight ? '<div class="checkin-stat"><div class="checkin-stat-val">' + entry.weight + '</div><div class="checkin-stat-label">lbs</div>' + (prev ? fmtDelta(entry.weight, prev.weight, true) : '') + '</div>' : '') +
+        (entry.bodyFat ? '<div class="checkin-stat"><div class="checkin-stat-val">' + entry.bodyFat + '%</div><div class="checkin-stat-label">Body Fat</div>' + (prev ? fmtDelta(entry.bodyFat, prev.bodyFat, true) : '') + '</div>' : '') +
+      '</div>' +
+      (measurements.length ? '<div class="checkin-measurements">' + measurements.join(' · ') + '</div>' : '') +
+      (habits.length ? '<div class="checkin-habits">' + habits.map(h => '<span class="checkin-habit-badge">' + escapeHtml(h) + '</span>').join('') + '</div>' : '') +
+      (entry.notes ? '<div class="checkin-note">"' + escapeHtml(entry.notes) + '"</div>' : '') +
+    '</div>';
+  }).join('');
+}
+
+async function initCheckins() {
+  const dateInput = document.getElementById('checkinDate');
+  if (dateInput) dateInput.value = todayISO();
+  renderCheckinHistory(await getCheckins());
+}
+
+/* ════════════════════ FOOD DATABASE ════════════════════ */
+const FOOD_DB = [
+  {brand:"Quest", name:"Protein Bar, Chocolate Chip Cookie Dough", serving:"1 bar (60g)", cal:190, protein:21, carbs:22, fat:8},
+  {brand:"Fairlife", name:"Core Power Protein Shake 26g", serving:"1 bottle (414ml)", cal:170, protein:26, carbs:9, fat:4.5},
+  {brand:"Chobani", name:"Non-Fat Greek Yogurt, Plain", serving:"1 cup (227g)", cal:130, protein:22, carbs:8, fat:0},
+  {brand:"Oikos", name:"Triple Zero Greek Yogurt, Vanilla", serving:"1 cup (150g)", cal:120, protein:15, carbs:13, fat:0},
+  {brand:"Fage", name:"Total 0% Greek Yogurt", serving:"170g", cal:100, protein:18, carbs:6, fat:0},
+  {brand:"Perfect Bar", name:"Peanut Butter Bar", serving:"1 bar (65g)", cal:310, protein:14, carbs:26, fat:18},
+  {brand:"Kirkland Signature", name:"Rotisserie Chicken Breast", serving:"4 oz (113g)", cal:180, protein:32, carbs:0, fat:5},
+  {brand:"Tyson", name:"Grilled Chicken Breast Strips", serving:"3 oz (85g)", cal:100, protein:21, carbs:1, fat:1.5},
+  {brand:"Great Value", name:"Long Grain White Rice, cooked", serving:"1 cup (158g)", cal:205, protein:4.3, carbs:45, fat:0.4},
+  {brand:"Barilla", name:"Protein+ Pasta, cooked", serving:"1 cup (140g)", cal:200, protein:10, carbs:37, fat:2.5},
+  {brand:"Dave's Killer Bread", name:"21 Whole Grains and Seeds", serving:"1 slice (45g)", cal:110, protein:5, carbs:22, fat:1.5},
+  {brand:"Ezekiel 4:9", name:"Sprouted Whole Grain Bread", serving:"1 slice (34g)", cal:80, protein:4, carbs:15, fat:0.5},
+  {brand:"Egglife", name:"Egg White Wrap", serving:"1 wrap (26g)", cal:25, protein:5, carbs:1, fat:0},
+  {brand:"Eggland's Best", name:"Large Eggs", serving:"1 egg (50g)", cal:70, protein:6, carbs:0.5, fat:5},
+  {brand:"RXBAR", name:"Chocolate Sea Salt Bar", serving:"1 bar (52g)", cal:210, protein:12, carbs:24, fat:9},
+  {brand:"Justin's", name:"Classic Almond Butter", serving:"2 tbsp (32g)", cal:190, protein:7, carbs:7, fat:16},
+  {brand:"Nature Valley", name:"Oats 'n Honey Granola Bar", serving:"2 bars (42g)", cal:190, protein:4, carbs:29, fat:7},
+  {brand:"Halo Top", name:"Vanilla Bean Ice Cream", serving:"1/2 cup (74g)", cal:70, protein:5, carbs:16, fat:1.5},
+  {brand:"Sargento", name:"Sharp Cheddar Cheese Slices", serving:"1 slice (21g)", cal:80, protein:5, carbs:0, fat:7},
+  {brand:"Land O'Lakes", name:"Butter", serving:"1 tbsp (14g)", cal:100, protein:0, carbs:0, fat:11},
+  {brand:"Premier Protein", name:"Chocolate Protein Shake", serving:"1 bottle (325ml)", cal:160, protein:30, carbs:5, fat:3},
+  {brand:"Muscle Milk", name:"Genuine Protein Shake, Vanilla", serving:"1 bottle (414ml)", cal:200, protein:25, carbs:9, fat:6},
+  {brand:"Quaker", name:"Old Fashioned Oats, dry", serving:"1/2 cup (40g)", cal:150, protein:5, carbs:27, fat:3},
+  {brand:"Generic", name:"Chicken Breast, grilled", serving:"4 oz (113g)", cal:187, protein:35, carbs:0, fat:4},
+  {brand:"Generic", name:"Salmon, cooked", serving:"4 oz (113g)", cal:233, protein:25, carbs:0, fat:15},
+  {brand:"Generic", name:"Ground Turkey 93/7, cooked", serving:"4 oz (113g)", cal:193, protein:22, carbs:0, fat:11},
+  {brand:"Generic", name:"Ground Beef 90/10, cooked", serving:"4 oz (113g)", cal:218, protein:24, carbs:0, fat:13},
+  {brand:"Generic", name:"Cottage Cheese, low fat", serving:"1 cup (226g)", cal:163, protein:28, carbs:6, fat:2.3},
+  {brand:"Generic", name:"Avocado", serving:"1/2 medium (68g)", cal:114, protein:1.3, carbs:6, fat:10.5},
+  {brand:"Generic", name:"Banana", serving:"1 medium (118g)", cal:105, protein:1.3, carbs:27, fat:0.4},
+  {brand:"Generic", name:"Blueberries", serving:"1 cup (148g)", cal:84, protein:1.1, carbs:21, fat:0.5},
+  {brand:"Generic", name:"Sweet Potato, baked", serving:"1 medium (114g)", cal:103, protein:2.3, carbs:24, fat:0.2},
+  {brand:"Generic", name:"Broccoli, steamed", serving:"1 cup (156g)", cal:55, protein:3.7, carbs:11, fat:0.6},
+  {brand:"Generic", name:"Almonds", serving:"1 oz (28g)", cal:164, protein:6, carbs:6, fat:14},
+  {brand:"Generic", name:"Peanut Butter", serving:"2 tbsp (32g)", cal:190, protein:8, carbs:7, fat:16},
+  {brand:"Generic", name:"Olive Oil", serving:"1 tbsp (14g)", cal:119, protein:0, carbs:0, fat:14},
+  {brand:"Generic", name:"White Rice, cooked", serving:"1 cup (158g)", cal:206, protein:4.3, carbs:45, fat:0.4},
+  {brand:"Generic", name:"Large Egg", serving:"1 egg (50g)", cal:72, protein:6.3, carbs:0.4, fat:5},
+];
+
+/* ════════════════════ FOOD LOG ════════════════════ */
+let activeMeal = 'Breakfast';
+
+function todayKey() {
+  const dateInput = document.getElementById('foodLogDate');
+  return dateInput && dateInput.value ? dateInput.value : new Date().toISOString().slice(0,10);
+}
+function foodStorageKey() { return 'foodlog:' + todayKey(); }
+
+function selectMeal(btn) {
+  document.querySelectorAll('.meal-tag').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  activeMeal = btn.dataset.meal;
+}
+
+async function getDayRecord() {
+  const raw = await storageGet(foodStorageKey());
+  return raw ? JSON.parse(raw) : { entries: [] };
+}
+async function saveDayRecord(record) { await storageSet(foodStorageKey(), JSON.stringify(record)); }
+
+function addFoodToLog(food) {
+  getDayRecord().then(record => {
+    record.entries.push(food);
+    saveDayRecord(record).then(() => renderFoodEntries(record.entries));
+  });
+  document.getElementById('foodSearch').value = '';
+  document.getElementById('searchResults').classList.remove('show');
+}
+
+async function removeLogItem(idx) {
+  const record = await getDayRecord();
+  record.entries.splice(idx, 1);
+  await saveDayRecord(record);
+  renderFoodEntries(record.entries);
+}
+
+function computeTotals(entries) {
+  let cal=0, protein=0, carbs=0, fat=0;
+  entries.forEach(e => { cal += e.cal; protein += e.protein; carbs += e.carbs; fat += e.fat; });
+  return { cal, protein, carbs, fat };
+}
+
+function renderFoodEntries(entries) {
+  const container = document.getElementById('foodEntries');
+  const totals = computeTotals(entries);
+
+  document.getElementById('totalCal').textContent = Math.round(totals.cal);
+  document.getElementById('totalProtein').textContent = Math.round(totals.protein) + 'g';
+  document.getElementById('totalCarbs').textContent = Math.round(totals.carbs) + 'g';
+  document.getElementById('totalFat').textContent = Math.round(totals.fat) + 'g';
+
+  const goals = getGoalsFromInputs();
+  updateBar('barCal', 'goalCalText', totals.cal, goals.cal, '');
+  updateBar('barProtein', 'goalProteinText', totals.protein, goals.protein, 'g');
+  updateBar('barCarbs', 'goalCarbsText', totals.carbs, goals.carbs, 'g');
+  updateBar('barFat', 'goalFatText', totals.fat, goals.fat, 'g');
+
+  if (!entries || entries.length === 0) {
+    container.innerHTML = '<div class="food-log-empty" id="foodEmptyMsg">No meals logged yet today — search above to add your first item</div>';
+    return;
+  }
+
+  container.innerHTML = entries.map((e, idx) => `
+    <div class="food-entry">
+      <div class="food-entry-left">
+        <div class="food-entry-top">
+          <span class="food-entry-meal">${escapeHtml(e.meal || '')}</span>
+          ${e.brand ? '<span class="food-entry-brand">' + escapeHtml(e.brand) + '</span>' : ''}
+        </div>
+        <div class="food-entry-name">${escapeHtml(e.name)}</div>
+        <div class="food-entry-macro">${escapeHtml(e.serving || '')} · P ${e.protein}g · C ${e.carbs}g · F ${e.fat}g</div>
+      </div>
+      <div class="food-entry-cal">${Math.round(e.cal)}</div>
+      <div class="food-entry-del" onclick="removeLogItem(${idx})">×</div>
+    </div>
+  `).join('');
+}
+
+function updateBar(barId, textId, value, goal, unit) {
+  const bar = document.getElementById(barId);
+  const text = document.getElementById(textId);
+  if (goal && goal > 0) {
+    const pct = Math.min((value / goal) * 100, 100);
+    bar.style.width = pct + '%';
+    text.textContent = 'of ' + goal + unit + ' goal';
+  } else {
+    bar.style.width = '0%';
+    text.textContent = '';
+  }
+}
+
+function getGoalsFromInputs() {
+  return {
+    cal: parseFloat(document.getElementById('goalCal').value) || 0,
+    protein: parseFloat(document.getElementById('goalProtein').value) || 0,
+    carbs: parseFloat(document.getElementById('goalCarbs').value) || 0,
+    fat: parseFloat(document.getElementById('goalFat').value) || 0,
+  };
+}
+
+async function saveGoals() {
+  await storageSet('macroGoals', JSON.stringify(getGoalsFromInputs()));
+}
+async function loadGoals() {
+  const raw = await storageGet('macroGoals');
+  if (!raw) return;
+  const goals = JSON.parse(raw);
+  document.getElementById('goalCal').value = goals.cal || '';
+  document.getElementById('goalProtein').value = goals.protein || '';
+  document.getElementById('goalCarbs').value = goals.carbs || '';
+  document.getElementById('goalFat').value = goals.fat || '';
+}
+
+document.getElementById('targetsToggle').onclick = () => {
+  document.getElementById('targetsForm').classList.toggle('show');
+};
+['goalCal','goalProtein','goalCarbs','goalFat'].forEach(id => {
+  document.getElementById(id).addEventListener('change', async () => {
+    await saveGoals();
+    const record = await getDayRecord();
+    renderFoodEntries(record.entries);
+  });
+});
+
+/* Search */
+const searchInput = document.getElementById('foodSearch');
+const searchResults = document.getElementById('searchResults');
+searchInput.addEventListener('input', () => {
+  const q = searchInput.value.trim().toLowerCase();
+  if (!q) { searchResults.classList.remove('show'); return; }
+  const matches = FOOD_DB.filter(f => (f.brand+' '+f.name).toLowerCase().includes(q)).slice(0,20);
+  if (matches.length===0) {
+    searchResults.innerHTML = '<div class="search-result-item" style="color:var(--grey2);">No matches — try "log a custom food" below</div>';
+  } else {
+    searchResults.innerHTML = matches.map((f,i) => `
+      <div class="search-result-item" data-idx="${i}">
+        <div class="sr-brand">${escapeHtml(f.brand)}</div>
+        <div class="sr-name">${escapeHtml(f.name)}</div>
+        <div class="sr-macro">${escapeHtml(f.serving)} · ${f.cal} cal · P ${f.protein}g C ${f.carbs}g F ${f.fat}g</div>
+      </div>`).join('');
+    matches.forEach((f,i) => {
+      searchResults.querySelector(`[data-idx="${i}"]`).onclick = () => addFoodToLog({ ...f, meal: activeMeal });
+    });
+  }
+  searchResults.classList.add('show');
+});
+document.addEventListener('click', (e) => { if (!e.target.closest('.search-wrap')) searchResults.classList.remove('show'); });
+
+/* Custom food */
+const customToggle = document.getElementById('customToggle');
+const customForm = document.getElementById('customForm');
+customToggle.onclick = () => {
+  customForm.classList.toggle('show');
+  customToggle.textContent = customForm.classList.contains('show') ? '− Hide custom food form' : '+ Log a custom food not in the list';
+};
+document.getElementById('cfAdd').onclick = () => {
+  const name = document.getElementById('cfName').value.trim();
+  if (!name) { document.getElementById('cfName').focus(); return; }
+  const food = {
+    brand: document.getElementById('cfBrand').value.trim(),
+    name: name,
+    serving: document.getElementById('cfServing').value.trim(),
+    cal: parseFloat(document.getElementById('cfCal').value) || 0,
+    protein: parseFloat(document.getElementById('cfProtein').value) || 0,
+    carbs: parseFloat(document.getElementById('cfCarbs').value) || 0,
+    fat: parseFloat(document.getElementById('cfFat').value) || 0,
+    meal: activeMeal,
+  };
+  addFoodToLog(food);
+  ['cfBrand','cfName','cfServing','cfCal','cfProtein','cfCarbs','cfFat'].forEach(id => document.getElementById(id).value='');
+  customForm.classList.remove('show');
+  customToggle.textContent = '+ Log a custom food not in the list';
+};
+
+async function loadFoodLogForDate() {
+  const container = document.getElementById('foodEntries');
+  container.innerHTML = '<div class="food-log-empty">Loading...</div>';
+  const record = await getDayRecord();
+  renderFoodEntries(record.entries);
+}
+
+async function initFoodLog() {
+  const dateInput = document.getElementById('foodLogDate');
+  dateInput.value = new Date().toISOString().slice(0,10);
+  dateInput.addEventListener('change', loadFoodLogForDate);
+  await loadGoals();
+  await loadFoodLogForDate();
+}
+
+/* ════════════════════ CONNECTION TEST ════════════════════ */
+async function testConnection() {
+  const statusEl = document.getElementById('connStatus');
+  statusEl.style.color = '#888';
+  statusEl.textContent = 'Testing...';
+  try {
+    const res = await fetch(SHEET_API_URL + '?action=set&key=' + CLIENT_PREFIX + 'connection_test&value=' + Date.now());
+    const data = await res.json();
+    if (data && data.success) { statusEl.style.color = '#22c55e'; statusEl.textContent = '✓ Connected — saving works'; }
+    else { statusEl.style.color = '#ef4444'; statusEl.textContent = '✗ Script responded but returned error'; }
+  } catch (e) {
+    statusEl.style.color = '#ef4444';
+    statusEl.textContent = '✗ Fetch blocked — ' + e.message;
+  }
+}
+
+/* ════════════════════ INIT ════════════════════ */
+// The page renders immediately with empty/default fields — nothing blocks
+// on the network. Saved data (weights, notes, food log, streak) fills in
+// quietly in the background as it arrives; the header "Data Sync" badge
+// shows Syncing → Synced/Offline the whole time so it's never a mystery
+// whether a save actually went through.
+document.addEventListener('DOMContentLoaded', () => {
+  (async () => {
+    await loadAllValuesCache();
+    await Promise.all([
+      loadAllWeights(),
+      loadSessionNotes(),
+      initFoodLog(),
+      initProgress(),
+    ]);
+  })();
+});
+</script>
+</body>
+</html>
